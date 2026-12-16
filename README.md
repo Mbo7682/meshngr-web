@@ -10,6 +10,7 @@ Meshngr is a messaging and map app for MeshCore radios. It talks to a nearby rad
 | --- | --- | --- |
 | English | `/` | Home, Getting started (`/getting-started/`), Support (`/support/`), Privacy (`/privacy/`) |
 | Danish | `/dk/` | Forside, Kom i gang (`/dk/kom-i-gang/`), Support (`/dk/support/`), Privatliv (`/dk/privatliv/`) |
+| German | `/de/` | Startseite, Erste Schritte (`/de/erste-schritte/`), Support (`/de/support/`), Datenschutz (`/de/datenschutz/`) |
 
 Everything is plain static HTML, CSS and a little JavaScript. There is no build step.
 
@@ -19,6 +20,7 @@ Everything is plain static HTML, CSS and a little JavaScript. There is no build 
 docs/            the published site (GitHub Pages serves this folder)
   index.html     English home page
   dk/            Danish pages
+  de/            German pages
   assets/        images, icons, styles, scripts
   sitemap.xml, robots.txt, 404.html
 README.md        this file

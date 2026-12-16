@@ -168,6 +168,11 @@ img { max-width: 100%; height: auto; display: block; }
   white-space: nowrap;
 }
 .nav-links a:hover, .nav-links a[aria-current="page"] { color: var(--cream); text-decoration: none; }
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
 .lang-pill {
   display: inline-flex;
   align-items: center;

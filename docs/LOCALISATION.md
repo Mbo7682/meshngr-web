@@ -1,6 +1,6 @@
-# Localisation (Danish and English)
+# Localisation (Danish, English, and German)
 
-Every user-facing string exists in English and Danish.
+Every user-facing string exists in English and Danish. The public website also has German pages.
 
 ## Where strings live
 
@@ -14,7 +14,7 @@ Every user-facing string exists in English and Danish.
 
 ## Language choice
 
-Settings has **Language / Sprog** with System, English and Danish. The choice is stored globally (`app_language`), not per radio, and applies straight away. Dates and "last seen" texts use `en-GB` or `da-DK`.
+Settings has **Language / Sprog** with System, English and Danish. The choice is stored globally (`app_language`), not per radio, and applies straight away. Dates and "last seen" texts use `en-GB` or `da-DK`. (App German strings are separate from the website.)
 
 ## Adding or changing a string
 
@@ -24,7 +24,7 @@ Settings has **Language / Sprog** with System, English and Danish. The choice is
 
 ## Website
 
-The website has English pages at the root of `docs/` and Danish pages under `docs/dk/`. Keep both in step.
+The website has English pages at the root of `docs/`, Danish pages under `docs/dk/`, and German pages under `docs/de/`. Keep all three in step. Keep the channel name **Mesh** and the word **Mute** untranslated on every language of the site.
 
 ## Wording
 

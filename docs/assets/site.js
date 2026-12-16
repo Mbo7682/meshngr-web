@@ -4,16 +4,17 @@
   var APP_STORE_URL = 'https://apps.apple.com/app/id6846440189';
 
   document.querySelectorAll('[data-appstore-cta]').forEach(function (el) {
-    var lang = document.documentElement.lang === 'da' ? 'da' : 'en';
+    var lang = document.documentElement.lang;
+    var labels = {
+      da: ['Hent i App Store', 'Kommer snart i App Store'],
+      de: ['Im App Store laden', 'Bald im App Store'],
+      en: ['Download on the App Store', 'Coming soon to the App Store'],
+    };
+    var pair = labels[lang] || labels.en;
     el.setAttribute('href', APP_STORE_URL);
     var labelEl = el.querySelector('[data-appstore-label]');
     if (labelEl) {
-      if (APP_STORE_LAUNCHED) {
-        labelEl.textContent = lang === 'da' ? 'Hent i App Store' : 'Download on the App Store';
-      } else {
-        labelEl.textContent =
-          lang === 'da' ? 'Kommer snart i App Store' : 'Coming soon to the App Store';
-      }
+      labelEl.textContent = APP_STORE_LAUNCHED ? pair[0] : pair[1];
     }
   });
 
@@ -100,9 +101,18 @@
   var board = document.querySelector('[data-support-board]');
   if (!board) return;
 
-  var boardLang = document.documentElement.lang === 'da' ? 'da' : 'en';
+  var docLang = document.documentElement.lang;
+  var boardLang = docLang === 'da' || docLang === 'de' ? docLang : 'en';
   var copy =
-    boardLang === 'da'
+    boardLang === 'de'
+      ? {
+          loading: 'Offene Einträge werden geladen…',
+          empty: 'Derzeit gibt es keine offenen Fehler oder Wünsche.',
+          error: 'Die Liste der offenen Einträge konnte gerade nicht geladen werden.',
+          bug: 'Fehler',
+          feature: 'Wunsch',
+        }
+      : boardLang === 'da'
       ? {
           loading: 'Henter åbne sager…',
           empty: 'Der er ingen åbne fejl eller ønsker lige nu.',
