@@ -105,16 +105,14 @@
     boardLang === 'da'
       ? {
           loading: 'Henter åbne sager…',
-          empty:
-            'Der er ingen åbne fejl eller ønsker lige nu. Skriv til support@meshngr.com eller opret en sag på GitHub.',
+          empty: 'Der er ingen åbne fejl eller ønsker lige nu.',
           error: 'Listen over åbne sager kunne ikke hentes lige nu.',
           bug: 'Fejl',
           feature: 'Ønske',
         }
       : {
           loading: 'Loading open issues…',
-          empty:
-            'There are no open bugs or feature requests right now. Email support@meshngr.com or open an issue on GitHub.',
+          empty: 'There are no open bugs or feature requests right now.',
           error: 'Could not load the open issues list right now.',
           bug: 'Bug',
           feature: 'Feature',
