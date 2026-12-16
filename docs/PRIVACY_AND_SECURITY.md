@@ -24,7 +24,7 @@ Uninstalling the app removes this data. TODO (Michael): decide whether the docs 
 ## What leaves the device
 
 - **Over the air (LoRa):** whatever the stock Companion firmware sends: messages, adverts, route discovery and trace requests, and room logins. Meshngr adds no extra data of its own.
-- **Over the internet:** only map downloads. The app fetches the manifest and PMTiles extract from the project's GitHub release (`maps-latest`). It sends no sign-in and no user identifier beyond what any HTTPS request reveals, such as the IP address. Messages never go over the internet.
+- **Over the internet:** only map downloads. The app fetches the manifest and PMTiles extract from the public Meshngr maps release on GitHub (`github.com/Mbo7682/meshngr-maps`, release `maps-latest`). It sends no sign-in and no user identifier beyond what any HTTPS request reveals, such as the IP address. Messages never go over the internet.
 - **Links to meshngr.com:** Settings links open the website pages in the browser.
 
 ## Permissions

@@ -57,7 +57,7 @@ Tables include `contacts`, `messages`, `outbound_queue`, `contact_presence`, `he
 
 ## Offline map
 
-- The app reads the map manifest at `https://github.com/Mbo7682/family-meshcore-app/releases/download/maps-latest/manifest.json`. The GitHub Actions workflow *Publish Denmark map* refreshes it (`denmark.pmtiles`, covering Denmark, southern Sweden and northern Germany, zoom 0–15).
+- The app reads the map manifest at `https://github.com/Mbo7682/meshngr-maps/releases/download/maps-latest/manifest.json`, served from the public [meshngr-maps](https://github.com/Mbo7682/meshngr-maps) repository. Its GitHub Actions workflow *Publish Denmark map* refreshes it (`denmark.pmtiles`, covering Denmark, southern Sweden and northern Germany, zoom 0–15).
 - The downloader saves an area around you (40 km radius by default, zoom 0–15) plus a regional overview, and can resume an interrupted download. It checks the archive before swapping it in.
 - While downloading, the app builds a search index from the named features in the vector tiles (roads, addresses, places, POIs). Search is Danish-tolerant (æ→ae, ø→o, å→aa).
 - Map centre: radio position, then phone position, then last known position, then a neutral region overview (`resolveMapCenter` in `src/map/geo.ts`).

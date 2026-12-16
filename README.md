@@ -42,6 +42,10 @@ To move the domain later:
 2. Add `docs/CNAME` here containing `meshngr.com`, push, and set the custom domain under Settings, Pages in this repository.
 3. Tick "Enforce HTTPS" once the certificate is issued. DNS records stay as they are, because they already point at GitHub Pages.
 
+## Internal notes that are also published
+
+`docs/` also contains technical notes carried over from the app project (`ARCHITECTURE.md`, `BUILD_AND_RELEASE.md`, `COMPANION_PROTOCOL.md`, `PRIVACY_AND_SECURITY.md`, `TESTING.md` and others). They are served on the public site as plain files. Once the app repository is private they are intended to live only there and be removed from this repository.
+
 ## Related repositories
 
 - [meshngr-maps](https://github.com/Mbo7682/meshngr-maps): the offline map downloads the app uses.
