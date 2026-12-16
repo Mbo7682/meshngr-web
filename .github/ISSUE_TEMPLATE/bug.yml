@@ -1,0 +1,14 @@
+name: Bug report
+description: Something in Meshngr does not work
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Please do not include names, message text or contact details.
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes:
+      label: App version and platform (e.g. 1.0 build 37, iPhone / Mac)
