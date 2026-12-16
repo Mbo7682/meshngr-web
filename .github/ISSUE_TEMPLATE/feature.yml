@@ -1,0 +1,10 @@
+name: Feature request
+description: An idea for Meshngr
+labels: [feature]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to see?
+      description: Please do not include names, message text or contact details.
+    validations: { required: true }
