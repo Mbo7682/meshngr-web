@@ -80,7 +80,10 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html {
+  scroll-behavior: smooth;
+  height: 100%;
+}
 body {
   margin: 0;
   background: var(--navy);
@@ -90,6 +93,14 @@ body {
   line-height: 1.6;
   overflow-x: clip;
   -webkit-font-smoothing: antialiased;
+  min-height: 100%;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+/* Keep the footer at the bottom of short pages without covering long content */
+body > main {
+  flex: 1 0 auto;
 }
 a { color: var(--orange); text-decoration: none; }
 a:hover { text-decoration: underline; }
@@ -810,6 +821,46 @@ details.faq-item p {
 .prose h1 { font-size: clamp(28px, 4vw, 40px); }
 .prose h2 { margin-top: 32px; font-size: 22px; }
 .prose p, .prose li { color: var(--cream-soft); }
+
+/* Public support board (open GitHub bugs / feature requests) */
+.support-board {
+  margin: 16px 0 8px;
+}
+.support-board-status {
+  margin: 0;
+  color: var(--cream-muted);
+  font-size: 15px;
+}
+.support-board-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 10px;
+}
+.support-board-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 10px 14px;
+  padding: 14px 16px;
+  background: var(--navy-card);
+  border: 1px solid var(--navy-border);
+  border-radius: 12px;
+}
+.support-board-kind {
+  flex: none;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--orange);
+}
+.support-board-item a {
+  color: var(--cream);
+  font-weight: 500;
+}
+.support-board-item a:hover { color: var(--orange); }
 
 /* Footer */
 .site-footer {

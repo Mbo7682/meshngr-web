@@ -93,3 +93,140 @@
     revealEls.forEach(function (el) { el.classList.add('is-visible'); });
   }, 1500);
 })();
+
+// Public support board: open bug + feature issues from Mbo7682/meshngr-web only.
+// Never fetch the private meshngr-app repo. Optional ?demo=1 uses local sample data.
+(function () {
+  var board = document.querySelector('[data-support-board]');
+  if (!board) return;
+
+  var boardLang = document.documentElement.lang === 'da' ? 'da' : 'en';
+  var copy =
+    boardLang === 'da'
+      ? {
+          loading: 'Henter åbne sager…',
+          empty:
+            'Der er ingen åbne fejl eller ønsker lige nu. Skriv til support@meshngr.com eller opret en sag på GitHub.',
+          error: 'Listen over åbne sager kunne ikke hentes lige nu.',
+          bug: 'Fejl',
+          feature: 'Ønske',
+        }
+      : {
+          loading: 'Loading open issues…',
+          empty:
+            'There are no open bugs or feature requests right now. Email support@meshngr.com or open an issue on GitHub.',
+          error: 'Could not load the open issues list right now.',
+          bug: 'Bug',
+          feature: 'Feature',
+        };
+
+  function setBoardMessage(text) {
+    board.innerHTML = '';
+    var p = document.createElement('p');
+    p.className = 'support-board-status';
+    p.textContent = text;
+    board.appendChild(p);
+  }
+
+  function labelNames(issue) {
+    return (issue.labels || []).map(function (label) {
+      return typeof label === 'string' ? label : label.name;
+    });
+  }
+
+  function issueKind(issue) {
+    var names = labelNames(issue);
+    if (names.indexOf('bug') !== -1) return 'bug';
+    if (names.indexOf('feature') !== -1) return 'feature';
+    return null;
+  }
+
+  function renderIssues(issues) {
+    var filtered = issues.filter(function (issue) {
+      return !issue.pull_request && issue.state === 'open' && issueKind(issue);
+    });
+    if (!filtered.length) {
+      setBoardMessage(copy.empty);
+      return;
+    }
+    filtered.sort(function (a, b) {
+      return String(b.updated_at || '').localeCompare(String(a.updated_at || ''));
+    });
+    board.innerHTML = '';
+    var list = document.createElement('ul');
+    list.className = 'support-board-list';
+    filtered.forEach(function (issue) {
+      var kind = issueKind(issue);
+      var li = document.createElement('li');
+      li.className = 'support-board-item';
+      var badge = document.createElement('span');
+      badge.className = 'support-board-kind';
+      badge.textContent = copy[kind];
+      var link = document.createElement('a');
+      link.href = issue.html_url;
+      link.target = '_blank';
+      link.rel = 'noopener';
+      link.textContent = issue.title;
+      li.appendChild(badge);
+      li.appendChild(link);
+      list.appendChild(li);
+    });
+    board.appendChild(list);
+  }
+
+  setBoardMessage(copy.loading);
+
+  var demo =
+    typeof URLSearchParams !== 'undefined' &&
+    new URLSearchParams(window.location.search).get('demo') === '1';
+
+  if (demo) {
+    renderIssues([
+      {
+        title: 'Sample bug: map pin stays after disconnect',
+        html_url: 'https://github.com/Mbo7682/meshngr-web/issues',
+        state: 'open',
+        updated_at: '2026-12-16T12:00:00Z',
+        labels: [{ name: 'bug' }],
+      },
+      {
+        title: 'Sample feature: export chat as text',
+        html_url: 'https://github.com/Mbo7682/meshngr-web/issues',
+        state: 'open',
+        updated_at: '2026-12-15T12:00:00Z',
+        labels: [{ name: 'feature' }],
+      },
+    ]);
+    return;
+  }
+
+  var base =
+    'https://api.github.com/repos/Mbo7682/meshngr-web/issues?state=open&per_page=100&labels=';
+
+  Promise.all([
+    fetch(base + 'bug').then(function (res) {
+      if (!res.ok) throw new Error('github ' + res.status);
+      return res.json();
+    }),
+    fetch(base + 'feature').then(function (res) {
+      if (!res.ok) throw new Error('github ' + res.status);
+      return res.json();
+    }),
+  ])
+    .then(function (parts) {
+      var byNumber = {};
+      parts.forEach(function (batch) {
+        (batch || []).forEach(function (issue) {
+          byNumber[issue.number] = issue;
+        });
+      });
+      renderIssues(
+        Object.keys(byNumber).map(function (key) {
+          return byNumber[key];
+        }),
+      );
+    })
+    .catch(function () {
+      setBoardMessage(copy.error);
+    });
+})();
