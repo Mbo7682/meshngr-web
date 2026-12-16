@@ -49,8 +49,8 @@ To move the domain later:
 
 ## Support and bug reports
 
-- Email [support@meshngr.com](mailto:support@meshngr.com).
-- Bugs and support requests are also welcome as [GitHub issues](https://github.com/Mbo7682/meshngr-web/issues) in this repository.
+- For support, email [support@meshngr.com](mailto:support@meshngr.com).
+- Public bug reports about the website or the app are welcome as [GitHub issues](https://github.com/Mbo7682/meshngr-web/issues) in this repository.
 
 Please do not put personal details in a public issue, such as your name, email address, phone number, location or radio and message contents. If a report needs them, send it by email instead.
 
