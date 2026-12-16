@@ -843,7 +843,6 @@ details.faq-item p {
   font-size: 15px;
 }
 .support-board-status--error {
-  box-shadow: inset 3px 0 0 #E0675F;
   color: var(--cream-soft);
 }
 .prose .support-board-list,
@@ -885,11 +884,9 @@ details.faq-item p {
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--orange);
-  box-shadow: inset 3px 0 0 var(--orange);
 }
 .support-board-item--bug .support-board-kind {
   color: #FF9A8F;
-  box-shadow: inset 3px 0 0 #E0675F;
 }
 .support-board-title {
   position: relative;
