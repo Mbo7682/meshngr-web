@@ -1,65 +1,80 @@
-# Meshngr website
+<p align="center">
+  <a href="https://meshngr.com"><img src="docs/assets/icons/meshngr-app-icon.svg" alt="Meshngr app icon" width="96" height="96"></a>
+</p>
 
-This repository holds the public website for **Meshngr** at [meshngr.com](https://meshngr.com).
+<h1 align="center">Meshngr</h1>
 
-Meshngr is a messaging and map app for MeshCore radios. It talks to a nearby radio over Bluetooth or USB, so people can keep in touch and see each other on a map without mobile coverage.
+<p align="center"><strong>Off-grid mesh messaging</strong></p>
 
-## What is on the site
+<h3 align="center">Messages that get through when the mobile network doesn't</h3>
 
-| Language | Address | Pages |
-| --- | --- | --- |
-| English | `/` | Home, Getting started (`/getting-started/`), Support (`/support/`), Privacy (`/privacy/`) |
-| Danish | `/dk/` | Forside, Kom i gang (`/dk/kom-i-gang/`), Support (`/dk/support/`), Privatliv (`/dk/privatliv/`) |
-| German | `/de/` | Startseite, Erste Schritte (`/de/erste-schritte/`), Support (`/de/support/`), Datenschutz (`/de/datenschutz/`) |
+<p align="center">
+  Message friends, neighbours and your group over small LoRa radios. No accounts, no servers, no cell towers.
+</p>
 
-Everything is plain static HTML, CSS and a little JavaScript. There is no build step.
+<p align="center">
+  <a href="https://meshngr.com"><strong>meshngr.com</strong></a> &nbsp;·&nbsp;
+  <a href="https://apps.apple.com/app/id6846440189">App Store (coming soon)</a> &nbsp;·&nbsp;
+  <a href="https://meshngr.com/getting-started/">Getting started</a> &nbsp;·&nbsp;
+  <a href="https://meshngr.com/support/">Support</a>
+</p>
 
-## Repository layout
+<p align="center">
+  <img src="docs/assets/og-card.jpg" alt="Meshngr: messages that get through when the mobile network doesn't" width="720">
+</p>
 
-```
-docs/            the published site (GitHub Pages serves this folder)
-  index.html     English home page
-  dk/            Danish pages
-  de/            German pages
-  assets/        images, icons, styles, scripts
-  sitemap.xml, robots.txt, 404.html
-README.md        this file
-```
+## How it works
 
-## How it is published
+Your message starts with you and hops from helper to helper, from across town to long regional distances, even hundreds of kilometres when helpers are well placed.
 
-GitHub Pages publishes the `docs/` folder on the `main` branch. Every push to `main` updates the site within a minute or two.
+1. **Onboard your radio.** Switch on your MeshCore Companion radio, hold it close to your phone, and pair it in three guided steps.
+2. **Find and approve contacts.** Nearby radios show up under Discovered nearby. Approve the people you know or scan each other's QR code.
+3. **Create and share groups.** Start shared groups for friends, neighbours or your team, and write just like normal texting.
+4. **Connect through helpers and the map.** Messages hop across local helpers (repeaters), and you can view contacts, helpers and routes on the offline map.
 
-Preview address: <https://mbo7682.github.io/meshngr-web/>
+<p align="center">
+  <img src="docs/assets/screens/en/01-home.jpg" alt="Contacts and groups on Home" width="200">
+  &nbsp;
+  <img src="docs/assets/screens/en/06-route-helpers.jpg" alt="See how a message travelled" width="200">
+  &nbsp;
+  <img src="docs/assets/screens/en/03-offline-map.jpg" alt="Offline map" width="200">
+</p>
 
-The pages use paths from the site root (for example `/assets/site.css`), so the preview address above shows the text but not the styling or images. The site renders fully once it is served from a root domain such as meshngr.com.
+## Features
 
-## Custom domain (not moved yet)
+- **Simple radio onboarding:** guided Bluetooth pairing, the EU/UK 869.618 MHz preset set automatically, and a built-in test radio to try the app without hardware.
+- **Contacts and Discovered nearby:** approve people you know, add contacts by QR code, and see when each person was last heard.
+- **Groups and private chats:** message one person privately or create shared groups for friends and neighbours.
+- **Helpers and offline maps:** save your local area with street names and offline search, see helpers on the map, and trace message routes.
+- **Clear delivery status:** see when a message is sent, caught by a helper along the way, and delivered at the other end.
+- **Private by design:** no accounts, no cloud servers, no tracking. Everything stays on your own radio and phone.
 
-**meshngr.com has not been moved to this repository yet.** It is still served from the original project repository. This repository intentionally has no `docs/CNAME` file, so publishing it does not claim the domain.
+## What you need
 
-To move the domain later:
+An iPhone and a LoRa radio running **MeshCore Companion (Bluetooth)** firmware. No SIM card, subscription or account is needed. The [Getting started guide](https://meshngr.com/getting-started/) walks you through setup and flashing.
 
-1. In the old repository, remove the custom domain under Settings, Pages.
-2. Add `docs/CNAME` here containing `meshngr.com`, push, and set the custom domain under Settings, Pages in this repository.
-3. Tick "Enforce HTTPS" once the certificate is issued. DNS records stay as they are, because they already point at GitHub Pages.
+- [meshcore.co.uk](https://meshcore.co.uk/): the official MeshCore project site and list of supported radios.
+- [flasher.meshcore.co.uk](https://flasher.meshcore.co.uk/): the official web flasher. Choose the Companion (Bluetooth) firmware for your device.
+- [MeshCore on GitHub](https://github.com/meshcore-dev/MeshCore) and the [MeshCore FAQ](https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md).
 
-## Internal notes that are also published
+Meshngr is an independent app and isn't affiliated with the MeshCore project. Meshngr is not an emergency service: always call 112 (or your local emergency number) when mobile service is available.
 
-`docs/` also contains technical notes carried over from the app project (`ARCHITECTURE.md`, `BUILD_AND_RELEASE.md`, `COMPANION_PROTOCOL.md`, `PRIVACY_AND_SECURITY.md`, `TESTING.md` and others). They are served on the public site as plain files. Once the app repository is private they are intended to live only there and be removed from this repository.
+## Languages
 
-## Related repositories
+The app and the website are in English, Danish and German.
 
-- [meshngr-maps](https://github.com/Mbo7682/meshngr-maps): the offline map downloads the app uses.
-- The app itself is developed in a private repository.
+- [meshngr.com/dk](https://meshngr.com/dk/): Dansk
+- [meshngr.com/de](https://meshngr.com/de/): Deutsch
 
-## Support and bug reports
+## Support and feedback
 
-- For support, email [support@meshngr.com](mailto:support@meshngr.com).
-- Public bug reports about the website or the app are welcome as [GitHub issues](https://github.com/Mbo7682/meshngr-web/issues) in this repository.
+- Email [support@meshngr.com](mailto:support@meshngr.com).
+- Found a bug or have an idea? [Open an issue](https://github.com/Mbo7682/meshngr-web/issues) in this repository. Bugs and ideas we take on appear on the [support board](https://meshngr.com/support/).
+- Please keep personal details out of public issues, such as your name, email address, phone number, location or message contents. Send those by email instead.
+- [Privacy policy](https://meshngr.com/privacy/)
 
-Please do not put personal details in a public issue, such as your name, email address, phone number, location or radio and message contents. If a report needs them, send it by email instead.
+## About this repo
 
-## Licence
+This repository is the source of the [meshngr.com](https://meshngr.com) website, served from `docs/` with GitHub Pages. The Meshngr app itself is closed source. Notes for editing the site are in [DEVELOPING.md](DEVELOPING.md).
 
-Map data on the site is (c) OpenStreetMap contributors, ODbL. Unless a file says otherwise, the site text and images are all rights reserved.
+Map data on the site is © OpenStreetMap contributors, ODbL. Unless a file says otherwise, the site text and images are all rights reserved.
