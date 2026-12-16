@@ -47,9 +47,12 @@ To move the domain later:
 - [meshngr-maps](https://github.com/Mbo7682/meshngr-maps): the offline map downloads the app uses.
 - The app itself is developed in a private repository.
 
-## Support
+## Support and bug reports
 
-Email [support@meshngr.com](mailto:support@meshngr.com).
+- Email [support@meshngr.com](mailto:support@meshngr.com).
+- Bugs and support requests are also welcome as [GitHub issues](https://github.com/Mbo7682/meshngr-web/issues) in this repository.
+
+Please do not put personal details in a public issue, such as your name, email address, phone number, location or radio and message contents. If a report needs them, send it by email instead.
 
 ## Licence
 
