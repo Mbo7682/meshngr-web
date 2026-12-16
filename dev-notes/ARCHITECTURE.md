@@ -73,4 +73,4 @@ Helpers (repeaters, advert types 2 and 3) are tracked in `HelperBook`. `getHelpe
 
 ## Desktop (Electron)
 
-`desktop/src/main.ts` serves the exported web build through a custom app protocol. It bridges Web Bluetooth device selection and permissions, handles map downloads in the main process, and adds the tray, notifications, badge and crash logging. See [BUILD_AND_RELEASE.md](BUILD_AND_RELEASE.md).
+`desktop/src/main.ts` serves the exported web build through a custom app protocol. It bridges Web Bluetooth device selection and permissions, handles map downloads in the main process, and adds the tray, notifications, badge and crash logging. See the build notes kept with the app source.

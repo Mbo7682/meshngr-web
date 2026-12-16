@@ -51,7 +51,7 @@ Your message starts with you and hops from helper to helper, from across town to
 
 ## What you need
 
-An iPhone and a LoRa radio running **MeshCore Companion (Bluetooth)** firmware. No SIM card, subscription or account is needed. The [Getting started guide](https://meshngr.com/getting-started/) walks you through setup and flashing.
+An iPhone and a LoRa radio running **MeshCore Companion (Bluetooth)** firmware, which you buy separately. Meshngr itself is a one-time purchase on the App Store (5.99 EUR or the local equivalent), with no subscription, no account and no in-app purchases. No SIM card is needed. The [Getting started guide](https://meshngr.com/getting-started/) walks you through setup and flashing.
 
 - [meshcore.co.uk](https://meshcore.co.uk/): the official MeshCore project site and list of supported radios.
 - [flasher.meshcore.co.uk](https://flasher.meshcore.co.uk/): the official web flasher. Choose the Companion (Bluetooth) firmware for your device.

@@ -24,6 +24,7 @@ docs/            the published site (GitHub Pages serves this folder)
   sitemap.xml, robots.txt, 404.html
 README.md        public overview of the project
 DEVELOPING.md    this file (not published, because it sits outside docs/)
+dev-notes/       engineering notes from the app project (not published)
 ```
 
 ## How it is published
@@ -38,9 +39,9 @@ Anything placed in `docs/` is public on the website. Keep internal notes at the 
 
 The support page loads open issues in this repository labelled `bug` or `feature` through `docs/assets/site.js`. The GitHub API caches the list for about a minute.
 
-## Internal notes that are still published
+## Engineering notes
 
-`docs/` still contains technical notes carried over from the app project (`ARCHITECTURE.md`, `BUILD_AND_RELEASE.md`, `COMPANION_PROTOCOL.md`, `PRIVACY_AND_SECURITY.md`, `TESTING.md` and others). They are served on the public site as plain files and are intended to be removed from this repository.
+Technical notes carried over from the app project live in [dev-notes/](dev-notes/). They sit outside `docs/`, so they are not published on meshngr.com, but they are readable on GitHub because this repository is public. Do not put secrets, signing details or private repository names in them.
 
 ## Related repositories
 

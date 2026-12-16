@@ -14,7 +14,7 @@ The website guide [meshngr.com/getting-started](https://meshngr.com/getting-star
 |---|---|
 | BLE does not work in Expo Go | BLE needs native modules. Use a dev build: `npx expo run:ios` / `npx expo run:android`. |
 | Native build fails after dependency changes | Run `npm install` so `patch-package` applies `patches/`, then `npx expo prebuild --clean`. |
-| GitHub Actions iOS workflow fails | Download the `ios-xcodebuild-logs-<run_id>` artifact from the run summary and check `archive.log` / `export.log`. The workflow needs Xcode 26.4 or newer (runner `macos-26`) and the `ASC_KEY_P8` secret. See [ci-ios.md](ci-ios.md). |
+| GitHub Actions iOS workflow fails | Download the `ios-xcodebuild-logs-<run_id>` artifact from the run summary and check `archive.log` / `export.log`. The workflow needs Xcode 26.4 or newer (runner `macos-26`) and the `ASC_KEY_P8` secret. See the build notes kept with the app source. |
 | Desktop: USB option unavailable | USB serial works in the Meshngr desktop app. Many browsers do not support Web Serial. |
 | Desktop: map download fails | Desktop downloads go through the Electron main process. Check the crash log in the app data folder (`family-mesh`). |
 | Offline map blank or outdated | Download the area again. Street-level detail needs the zoom-15 archive. After an app update that changes the map format, download again. |
