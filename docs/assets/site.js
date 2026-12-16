@@ -128,10 +128,10 @@
           feature: 'Feature',
         };
 
-  function setBoardMessage(text) {
+  function setBoardMessage(text, state) {
     board.innerHTML = '';
     var p = document.createElement('p');
-    p.className = 'support-board-status';
+    p.className = 'support-board-status' + (state ? ' support-board-status--' + state : '');
     p.textContent = text;
     board.appendChild(p);
   }
@@ -154,7 +154,7 @@
       return !issue.pull_request && issue.state === 'open' && issueKind(issue);
     });
     if (!filtered.length) {
-      setBoardMessage(copy.empty);
+      setBoardMessage(copy.empty, 'empty');
       return;
     }
     filtered.sort(function (a, b) {
@@ -166,23 +166,27 @@
     filtered.forEach(function (issue) {
       var kind = issueKind(issue);
       var li = document.createElement('li');
-      li.className = 'support-board-item';
-      var badge = document.createElement('span');
-      badge.className = 'support-board-kind';
-      badge.textContent = copy[kind];
+      li.className = 'support-board-item support-board-item--' + kind;
       var link = document.createElement('a');
+      link.className = 'support-board-row';
       link.href = issue.html_url;
       link.target = '_blank';
       link.rel = 'noopener';
-      link.textContent = issue.title;
-      li.appendChild(badge);
+      var badge = document.createElement('span');
+      badge.className = 'support-board-kind';
+      badge.textContent = copy[kind];
+      var title = document.createElement('span');
+      title.className = 'support-board-title';
+      title.textContent = issue.title;
+      link.appendChild(badge);
+      link.appendChild(title);
       li.appendChild(link);
       list.appendChild(li);
     });
     board.appendChild(list);
   }
 
-  setBoardMessage(copy.loading);
+  setBoardMessage(copy.loading, 'loading');
 
   var demo =
     typeof URLSearchParams !== 'undefined' &&
@@ -235,6 +239,6 @@
       );
     })
     .catch(function () {
-      setBoardMessage(copy.error);
+      setBoardMessage(copy.error, 'error');
     });
 })();

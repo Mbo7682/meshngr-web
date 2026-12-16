@@ -827,45 +827,111 @@ details.faq-item p {
 .prose h2 { margin-top: 32px; font-size: 22px; }
 .prose p, .prose li { color: var(--cream-soft); }
 
-/* Public support board (open GitHub bugs / feature requests) */
+/* Public support board (open GitHub bugs / feature requests):
+   one rounded card, two-column rows (type | title), subtle dividers. */
 .support-board {
   margin: 16px 0 8px;
+  --board-kind-w: 112px;
 }
 .support-board-status {
   margin: 0;
+  padding: 16px 20px;
+  background: var(--navy-card);
+  border: 1px solid var(--navy-border);
+  border-radius: var(--radius);
   color: var(--cream-muted);
   font-size: 15px;
 }
+.support-board-status--error {
+  box-shadow: inset 3px 0 0 #E0675F;
+  color: var(--cream-soft);
+}
+.prose .support-board-list,
 .support-board-list {
   list-style: none;
   padding: 0;
   margin: 0;
-  display: grid;
-  gap: 10px;
-}
-.support-board-item {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 10px 14px;
-  padding: 14px 16px;
   background: var(--navy-card);
   border: 1px solid var(--navy-border);
-  border-radius: 12px;
+  border-radius: var(--radius);
+  overflow: hidden;
 }
+.prose .support-board-list li,
+.support-board-item {
+  margin: 0;
+  padding: 0;
+}
+.support-board-item + .support-board-item {
+  border-top: 1px solid var(--navy-border);
+}
+.support-board-row {
+  display: grid;
+  grid-template-columns: var(--board-kind-w) minmax(0, 1fr);
+  align-items: stretch;
+  min-height: 52px;
+  color: var(--cream);
+  text-decoration: none;
+}
+.support-board-row:hover,
+.support-board-row:focus-visible { text-decoration: none; }
 .support-board-kind {
-  flex: none;
+  display: flex;
+  align-items: center;
+  padding: 14px 16px;
+  background: var(--navy-elevated);
+  border-right: 1px solid var(--navy-border);
   font-size: 12px;
   font-weight: 600;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--orange);
+  box-shadow: inset 3px 0 0 var(--orange);
 }
-.support-board-item a {
-  color: var(--cream);
+.support-board-item--bug .support-board-kind {
+  color: #FF9A8F;
+  box-shadow: inset 3px 0 0 #E0675F;
+}
+.support-board-title {
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 14px 44px 14px 20px;
   font-weight: 500;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
 }
-.support-board-item a:hover { color: var(--orange); }
+.support-board-title::after {
+  content: "";
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  width: 8px;
+  height: 8px;
+  border-top: 2px solid var(--cream-muted);
+  border-right: 2px solid var(--cream-muted);
+  transform: translateY(-50%) rotate(45deg);
+  transition: border-color 0.15s ease, right 0.15s ease;
+}
+.support-board-row:hover .support-board-title,
+.support-board-row:focus-visible .support-board-title { color: var(--orange); }
+.support-board-row:hover .support-board-title::after,
+.support-board-row:focus-visible .support-board-title::after {
+  border-color: var(--orange);
+  right: 17px;
+}
+.support-board-row:hover .support-board-kind,
+.support-board-row:focus-visible .support-board-kind { background: #132140; }
+.support-board-row:focus-visible {
+  outline: 2px solid var(--orange);
+  outline-offset: -2px;
+}
+@media (max-width: 480px) {
+  .support-board { --board-kind-w: 92px; }
+  .support-board-kind { padding: 12px 12px; font-size: 11px; letter-spacing: 0.04em; }
+  .support-board-title { padding: 12px 36px 12px 14px; font-size: 15px; }
+  .support-board-title::after { right: 14px; }
+  .support-board-status { padding: 14px 16px; }
+}
 
 /* Footer */
 .site-footer {
