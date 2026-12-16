@@ -1,0 +1,1 @@
+BSD-3-Clause. See https://github.com/protomaps/PMTiles/blob/main/LICENSE (pmtiles JS 4.5.0).

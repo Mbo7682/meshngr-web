@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Meshngr – messages that get through when the mobile network doesn't</title>
+  <meta name="description" content="Private messaging and offline maps over LoRa radios running MeshCore Companion firmware. No accounts, no servers, no cell towers." />
+  <link rel="canonical" href="https://meshngr.com/" />
+  <link rel="alternate" hreflang="en" href="https://meshngr.com/" />
+  <link rel="alternate" hreflang="da" href="https://meshngr.com/dk/" />
+  <link rel="alternate" hreflang="x-default" href="https://meshngr.com/" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Meshngr" />
+  <meta property="og:title" content="Meshngr – messages that get through when the mobile network doesn't" />
+  <meta property="og:description" content="Private messaging and offline maps over LoRa radios running MeshCore Companion firmware. No accounts, no servers, no cell towers." />
+  <meta property="og:url" content="https://meshngr.com/" />
+  <meta property="og:image" content="https://meshngr.com/assets/og-card.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Meshngr – messages that get through when the mobile network doesn't" />
+  <meta name="twitter:description" content="Private messaging and offline maps over LoRa radios running MeshCore Companion firmware. No accounts, no servers, no cell towers." />
+  <meta name="twitter:image" content="https://meshngr.com/assets/og-card.jpg" />
+  <link rel="stylesheet" href="/assets/site.css?v=20261215k" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="wordmark" href="/" aria-label="Meshngr"><img src="/favicon.svg" width="26" height="26" alt="" aria-hidden="true" />meshngr</a>
+    <div class="header-right">
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="/getting-started/">Getting started</a>
+        <a href="/support/">Support</a>
+        <a href="/privacy/">Privacy</a>
+      </nav>
+      <a class="lang-pill" href="/dk/" lang="da">Dansk</a>
+      <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav-panel" aria-label="Menu">☰</button>
+    </div>
+  </div>
+  <nav id="mobile-nav-panel" class="mobile-nav" aria-label="Mobile navigation">
+    <a href="/getting-started/">Getting started</a>
+        <a href="/support/">Support</a>
+        <a href="/privacy/">Privacy</a>
+  </nav>
+</header>
+
+<main>
+  <!-- 1. Hero -->
+  <section class="hero" style="border-top:none;">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Off-grid mesh messaging</span>
+        <h1>Messages that get through when the mobile network doesn't</h1>
+        <p class="hero-sub">Message family, friends, and neighbours over small LoRa radios — no accounts, no servers, no cell towers.</p>
+        <div class="cta-row">
+          <a class="btn-primary" data-appstore-cta href="https://apps.apple.com/app/id6846440189" target="_blank" rel="noopener">
+            <span data-appstore-label>Coming soon to the App Store</span>
+          </a>
+          <a class="btn-secondary" href="/getting-started/">Read the Getting started guide</a>
+        </div>
+      </div>
+      <div class="phone-frame" data-bumper="orange"><span class="bumper-reflect" aria-hidden="true"></span><div class="phone-screen-wrap"><img src="/assets/screens/en/01-home.jpg?v=20261216a" width="440" height="956" alt="Meshngr home screen on iPhone" /></div></div>
+    </div>
+  </section>
+
+  <!-- 2. Animated Map Story: How it works -->
+  <section class="reveal">
+    <div class="container">
+      <div class="section-head">
+        <h2>How it works</h2>
+        <p class="section-lead">Your message starts with you and hops from helper to helper — from across town to long regional distances, even hundreds of kilometres when helpers are well placed.</p>
+      </div>
+      
+<div class="hop-card live-map-card" data-map-story data-live-map>
+  <div class="live-map" data-live-map-canvas aria-hidden="true"></div>
+  <div class="hop-poster" aria-hidden="true">
+
+  <div class="hop-stage">
+  <svg class="hop-svg" viewBox="-180 -180 1080 1080" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Map story across Denmark from Kolding to Odense: A message starts with You in Kolding and hops via 4 helpers near Fredericia, Middelfart, Ejby, and Vissenbjerg to Mum in Odense (approx. 66 km).">
+    <g class="map-story-camera">
+      <!-- Real OpenStreetMap Kolding -> Lillebælt -> Middelfart -> Odense dark map rendered from denmark.pmtiles with ~18 km padding on all sides -->
+      <image href="/assets/map-kolding-odense.webp?v=20261214c" x="-180" y="-180" width="1080" height="1080" preserveAspectRatio="none" />
+      <!-- High-res z11 detail overlay for crisp 3x-DPR Start zoom around Kolding (fades smoothly during zoom-out) -->
+      <image class="hop-detail-overlay" href="/assets/map-kolding-detail.webp?v=20261214c" x="-90" y="164" width="360" height="360" preserveAspectRatio="none" />
+
+      <!-- Idle off-route muted helpers (Vejle, Assens, Bogense) + Nearby contact in Kolding -->
+      <g opacity="0.88">
+        <svg class="hop-idle-helper" x="166" y="138" width="32" height="32" viewBox="0 0 64 64"><circle cx="32" cy="32" r="29" fill="#0D1930" stroke="rgba(148,163,184,0.6)" stroke-width="3"/><g transform="translate(11,11) scale(0.875)"><path fill="rgba(148, 163, 184, 0.28)" d="M24,3C12.972,3,4,11.972,4,23c0,8.47,5.3,15.708,12.751,18.62l0.437-1.968C10.632,36.96,6,30.514,6,23c0-9.925,8.075-18,18-18s18,8.075,18,18c0,7.514-4.632,13.96-11.188,16.652l0.437,1.968C38.7,38.708,44,31.47,44,23C44,11.972,35.028,3,24,3z"/><path fill="rgba(148, 163, 184, 0.48)" d="M24,8C15.729,8,9,14.729,9,23c0,6.079,3.641,11.314,8.852,13.667l0.445-2.003C13.984,32.546,11,28.121,11,23c0-7.168,5.832-13,13-13s13,5.832,13,13c0,5.121-2.984,9.546-7.297,11.664l0.445,2.003C35.359,34.314,39,29.079,39,23C39,14.729,32.271,8,24,8z"/><path fill="rgba(148, 163, 184, 0.72)" d="M18.971,31.629l0.46-2.071C17.36,28.111,16,25.713,16,23c0-4.411,3.589-8,8-8s8,3.589,8,8c0,2.713-1.36,5.111-3.432,6.558l0.46,2.071C31.997,29.893,34,26.68,34,23c0-5.514-4.486-10-10-10s-10,4.486-10,10C14,26.68,16.003,29.893,18.971,31.629z"/><path fill="rgba(203, 213, 225, 0.65)" d="M28,23c0-2.209-1.791-4-4-4s-4,1.791-4,4c0,1.862,1.278,3.412,3,3.859V45h2V26.859C26.722,26.412,28,24.862,28,23z"/></g></svg>
+        <svg class="hop-idle-helper" x="332" y="538" width="32" height="32" viewBox="0 0 64 64"><circle cx="32" cy="32" r="29" fill="#0D1930" stroke="rgba(148,163,184,0.6)" stroke-width="3"/><g transform="translate(11,11) scale(0.875)"><path fill="rgba(148, 163, 184, 0.28)" d="M24,3C12.972,3,4,11.972,4,23c0,8.47,5.3,15.708,12.751,18.62l0.437-1.968C10.632,36.96,6,30.514,6,23c0-9.925,8.075-18,18-18s18,8.075,18,18c0,7.514-4.632,13.96-11.188,16.652l0.437,1.968C38.7,38.708,44,31.47,44,23C44,11.972,35.028,3,24,3z"/><path fill="rgba(148, 163, 184, 0.48)" d="M24,8C15.729,8,9,14.729,9,23c0,6.079,3.641,11.314,8.852,13.667l0.445-2.003C13.984,32.546,11,28.121,11,23c0-7.168,5.832-13,13-13s13,5.832,13,13c0,5.121-2.984,9.546-7.297,11.664l0.445,2.003C35.359,34.314,39,29.079,39,23C39,14.729,32.271,8,24,8z"/><path fill="rgba(148, 163, 184, 0.72)" d="M18.971,31.629l0.46-2.071C17.36,28.111,16,25.713,16,23c0-4.411,3.589-8,8-8s8,3.589,8,8c0,2.713-1.36,5.111-3.432,6.558l0.46,2.071C31.997,29.893,34,26.68,34,23c0-5.514-4.486-10-10-10s-10,4.486-10,10C14,26.68,16.003,29.893,18.971,31.629z"/><path fill="rgba(203, 213, 225, 0.65)" d="M28,23c0-2.209-1.791-4-4-4s-4,1.791-4,4c0,1.862,1.278,3.412,3,3.859V45h2V26.859C26.722,26.412,28,24.862,28,23z"/></g></svg>
+        <svg class="hop-idle-helper" x="445" y="230" width="32" height="32" viewBox="0 0 64 64"><circle cx="32" cy="32" r="29" fill="#0D1930" stroke="rgba(148,163,184,0.6)" stroke-width="3"/><g transform="translate(11,11) scale(0.875)"><path fill="rgba(148, 163, 184, 0.28)" d="M24,3C12.972,3,4,11.972,4,23c0,8.47,5.3,15.708,12.751,18.62l0.437-1.968C10.632,36.96,6,30.514,6,23c0-9.925,8.075-18,18-18s18,8.075,18,18c0,7.514-4.632,13.96-11.188,16.652l0.437,1.968C38.7,38.708,44,31.47,44,23C44,11.972,35.028,3,24,3z"/><path fill="rgba(148, 163, 184, 0.48)" d="M24,8C15.729,8,9,14.729,9,23c0,6.079,3.641,11.314,8.852,13.667l0.445-2.003C13.984,32.546,11,28.121,11,23c0-7.168,5.832-13,13-13s13,5.832,13,13c0,5.121-2.984,9.546-7.297,11.664l0.445,2.003C35.359,34.314,39,29.079,39,23C39,14.729,32.271,8,24,8z"/><path fill="rgba(148, 163, 184, 0.72)" d="M18.971,31.629l0.46-2.071C17.36,28.111,16,25.713,16,23c0-4.411,3.589-8,8-8s8,3.589,8,8c0,2.713-1.36,5.111-3.432,6.558l0.46,2.071C31.997,29.893,34,26.68,34,23c0-5.514-4.486-10-10-10s-10,4.486-10,10C14,26.68,16.003,29.893,18.971,31.629z"/><path fill="rgba(203, 213, 225, 0.65)" d="M28,23c0-2.209-1.791-4-4-4s-4,1.791-4,4c0,1.862,1.278,3.412,3,3.859V45h2V26.859C26.722,26.412,28,24.862,28,23z"/></g></svg>
+        <g transform="translate(110,318)">
+          <g class="map-pin-scale">
+            <image href="/assets/icons/person-nearby.svg" x="-11" y="-11" width="22" height="22" />
+            <text y="19" text-anchor="middle" fill="#9FB0CC" font-size="8.5" font-weight="600">Nearby</text>
+          </g>
+        </g>
+      </g>
+
+      <!-- Real-coordinate 5-hop line-of-sight route (Kolding -> Fredericia -> Middelfart -> Ejby -> Vissenbjerg -> Odense = 66 km) -->
+      <path class="hop-seg hop-seg-1" d="M94,344 L198,261" fill="none" stroke="#FF7A1A" stroke-width="3.6" stroke-linecap="round" />
+      <path class="hop-seg hop-seg-2" d="M198,261 L249,308" fill="none" stroke="#FF7A1A" stroke-width="3.6" stroke-linecap="round" />
+      <path class="hop-seg hop-seg-3" d="M249,308 L371,390" fill="none" stroke="#FF7A1A" stroke-width="3.6" stroke-linecap="round" />
+      <path class="hop-seg hop-seg-4" d="M371,390 L486,438" fill="none" stroke="#FF7A1A" stroke-width="3.6" stroke-linecap="round" />
+      <path class="hop-seg hop-seg-5" d="M486,438 L649,421" fill="none" stroke="#FF7A1A" stroke-width="3.6" stroke-linecap="round" />
+
+      <!-- True Haversine per-hop distance pills -->
+      <g font-size="11.5" font-weight="700" fill="#FFA35C" text-anchor="middle">
+        <g class="hop-dist hop-dist-1" transform="translate(132,276)">
+          <rect x="-25" y="-11" width="50" height="20" rx="10" fill="#0D1930" stroke="#FF7A1A" stroke-opacity="0.6" />
+          <text y="3.5">14 km</text>
+        </g>
+        <g class="hop-dist hop-dist-2" transform="translate(242,268)">
+          <rect x="-22" y="-11" width="44" height="20" rx="10" fill="#0D1930" stroke="#FF7A1A" stroke-opacity="0.6" />
+          <text y="3.5">7 km</text>
+        </g>
+        <g class="hop-dist hop-dist-3" transform="translate(318,334)">
+          <rect x="-25" y="-11" width="50" height="20" rx="10" fill="#0D1930" stroke="#FF7A1A" stroke-opacity="0.6" />
+          <text y="3.5">15 km</text>
+        </g>
+        <g class="hop-dist hop-dist-4" transform="translate(432,400)">
+          <rect x="-25" y="-11" width="50" height="20" rx="10" fill="#0D1930" stroke="#FF7A1A" stroke-opacity="0.6" />
+          <text y="3.5">13 km</text>
+        </g>
+        <g class="hop-dist hop-dist-5" transform="translate(568,414)">
+          <rect x="-25" y="-11" width="50" height="20" rx="10" fill="#0D1930" stroke="#FF7A1A" stroke-opacity="0.6" />
+          <text y="3.5">17 km</text>
+        </g>
+      </g>
+
+      <!-- Active Route Markers: app emoji person pins (You 🙂, Mum 👩) + HelperIcon markers -->
+      <!-- You / Dig (Kolding) -->
+      <g transform="translate(94,344)">
+        <g class="map-pin-scale">
+          <image href="/assets/icons/person-you.svg" x="-22" y="-22" width="44" height="44" />
+          <rect x="-24" y="25" width="48" height="20" rx="10" fill="#0D1930" stroke="#FF7A1A" />
+          <text y="39" text-anchor="middle" fill="#FAF3E0" font-size="12" font-weight="700">You</text>
+        </g>
+      </g>
+
+      <!-- Helper 1 (Fredericia) -->
+      <g class="hop-node-reveal hop-node-1" transform="translate(198,261)">
+        <g class="map-pin-scale">
+          <circle class="hop-ping hop-ping-1" r="24" fill="none" stroke="#FF7A1A" stroke-width="2.5" />
+          <image href="/assets/icons/helper-map.svg" x="-19" y="-19" width="38" height="38" />
+          <rect x="-33" y="21" width="66" height="19" rx="9.5" fill="#0D1930" stroke="#263D69" />
+          <text y="34" text-anchor="middle" fill="#C5D0E3" font-size="11" font-weight="600">Helper 1</text>
+        </g>
+      </g>
+
+      <!-- Helper 2 (Middelfart / Lillebælt) -->
+      <g class="hop-node-reveal hop-node-2" transform="translate(249,308)">
+        <g class="map-pin-scale">
+          <circle class="hop-ping hop-ping-2" r="24" fill="none" stroke="#FF7A1A" stroke-width="2.5" />
+          <image href="/assets/icons/helper-map.svg" x="-19" y="-19" width="38" height="38" />
+          <rect x="-33" y="21" width="66" height="19" rx="9.5" fill="#0D1930" stroke="#263D69" />
+          <text y="34" text-anchor="middle" fill="#C5D0E3" font-size="11" font-weight="600">Helper 2</text>
+        </g>
+      </g>
+
+      <!-- Helper 3 (Ejby) -->
+      <g class="hop-node-reveal hop-node-3" transform="translate(371,390)">
+        <g class="map-pin-scale">
+          <circle class="hop-ping hop-ping-3" r="24" fill="none" stroke="#FF7A1A" stroke-width="2.5" />
+          <image href="/assets/icons/helper-map.svg" x="-19" y="-19" width="38" height="38" />
+          <rect x="-33" y="21" width="66" height="19" rx="9.5" fill="#0D1930" stroke="#263D69" />
+          <text y="34" text-anchor="middle" fill="#C5D0E3" font-size="11" font-weight="600">Helper 3</text>
+        </g>
+      </g>
+
+      <!-- Helper 4 (Vissenbjerg) -->
+      <g class="hop-node-reveal hop-node-4" transform="translate(486,438)">
+        <g class="map-pin-scale">
+          <circle class="hop-ping hop-ping-4" r="24" fill="none" stroke="#FF7A1A" stroke-width="2.5" />
+          <image href="/assets/icons/helper-map.svg" x="-19" y="-19" width="38" height="38" />
+          <rect x="-33" y="21" width="66" height="19" rx="9.5" fill="#0D1930" stroke="#263D69" />
+          <text y="34" text-anchor="middle" fill="#C5D0E3" font-size="11" font-weight="600">Helper 4</text>
+        </g>
+      </g>
+
+      <!-- Mum / Mor (Odense) -->
+      <g class="hop-node-reveal hop-node-5" transform="translate(649,421)">
+        <g class="map-pin-scale">
+          <circle class="hop-ping hop-ping-5" r="26" fill="none" stroke="#34D37B" stroke-width="2.8" />
+          <image href="/assets/icons/person-mum.svg" x="-22" y="-22" width="44" height="44" />
+          <rect x="-26" y="25" width="52" height="20" rx="10" fill="#0D1930" stroke="#34D37B" />
+          <text y="39" text-anchor="middle" fill="#FAF3E0" font-size="12" font-weight="700">Mum</text>
+        </g>
+      </g>
+    </g>
+  </svg>
+  </div>
+  </div>
+  <p class="sr-only live-map-desc">Map story across Denmark from Kolding to Odense: A message starts with You in Kolding and hops via 4 helpers near Fredericia, Middelfart, Ejby, and Vissenbjerg to Mum in Odense (approx. 66 km).</p>
+  <!-- Truthful HUD scale bar updating with zoom (0-4 km -> 0-10 km -> 0-15 km) -->
+  <div class="scale-hud" aria-hidden="true">
+    <div class="scale-tier scale-start"><span>0</span><span>2</span><span>4 km</span></div>
+    <div class="scale-tier scale-mid"><span>0</span><span>5</span><span>10 km</span></div>
+    <div class="scale-tier scale-end"><span>0</span><span>7.5</span><span>15 km</span></div>
+    <div class="scale-bar-line"></div>
+  </div>
+  <div class="map-osm-attr">© OpenStreetMap contributors</div>
+  <div class="map-route-summary hop-summary" aria-hidden="true">≈ 66 km · 5 hops</div>
+</div>
+<div class="map-live-cta-wrap">
+  <a class="btn-secondary map-live-cta" href="https://meshcore-analyzer.eu/#map" target="_blank" rel="noopener"><span>See live MeshCore traffic across Europe</span><svg class="map-live-cta-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>
+</div>
+      <div class="grid-2">
+        <div class="card">
+          <span class="step-num">1</span>
+          <h3>Onboard your radio</h3>
+          <p>Switch on your MeshCore Companion radio, hold it close to your phone, and pair it in three guided steps.</p>
+        </div>
+<div class="card">
+          <span class="step-num">2</span>
+          <h3>Find and approve contacts</h3>
+          <p>Nearby radios show up under Discovered nearby. Approve the people you know or scan each other’s QR code.</p>
+        </div>
+<div class="card">
+          <span class="step-num">3</span>
+          <h3>Create and share groups</h3>
+          <p>Start shared groups for family, friends, or neighbours and write just like normal texting.</p>
+        </div>
+<div class="card">
+          <span class="step-num">4</span>
+          <h3>Connect through helpers & map</h3>
+          <p>Messages hop across local helpers (repeaters), and you can view contacts, helpers, and routes on the offline map.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Real-life examples -->
+  <section class="reveal">
+    <div class="container">
+      <div class="section-head">
+        <h2>Everyday outings and peace of mind</h2>
+        <p class="section-lead">Built for ordinary moments when mobile networks are missing, patchy, or overloaded.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-icon" aria-hidden="true">⚡</div>
+          <h3>Storms and power cuts at home</h3>
+          <p>When severe weather knocks out power or mobile masts, you can still check in with family and neighbours down the road.</p>
+        </div>
+<div class="card">
+          <div class="card-icon" aria-hidden="true">🌲</div>
+          <h3>Hiking and cabin trips with no signal</h3>
+          <p>Stay in touch on the trail or at a remote cabin without climbing a ridge hoping for a single bar of service.</p>
+        </div>
+<div class="card">
+          <div class="card-icon" aria-hidden="true">🎵</div>
+          <h3>Festivals and crowded events</h3>
+          <p>When thousands of phones jam the local cell tower, messages between friends still hop straight through over radio.</p>
+        </div>
+<div class="card">
+          <div class="card-icon" aria-hidden="true">🏘️</div>
+          <h3>Neighbourhood preparedness</h3>
+          <p>A calm, practical backup channel for your street or local community — agree on a shared group name ahead of time.</p>
+        </div>
+<div class="card">
+          <div class="card-icon" aria-hidden="true">🏖️</div>
+          <h3>Kids at the summer house</h3>
+          <p>Clip a small pocket radio to a backpack so everyone can check in from the beach or woods with no SIM card or phone plan.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Screenshot gallery (scrollbar-free with arrows, edge fades, dots & keyboard support) -->
+  <section class="reveal">
+    <div class="container">
+      <div class="section-head">
+        <h2>Inside the app</h2>
+        <p class="section-lead">Home, groups, the Mesh channel with mentions, message routes through helpers, and the offline map.</p>
+      </div>
+      <div class="gallery-wrap" data-gallery-wrap>
+        <div class="gallery" tabindex="0" role="region" aria-label="Meshngr screenshots">
+          <figure class="gallery-item" style="margin:0;">
+            <div class="phone-frame" data-bumper="green"><span class="bumper-reflect" aria-hidden="true"></span><div class="phone-screen-wrap"><img src="/assets/screens/en/01-home.jpg?v=20261216a" width="440" height="956" loading="lazy" alt="Home screen with the Mesh channel, groups and contacts, a reach-out button on a contact not heard for a while, and an @Maya mentioned you pill on Mesh" /></div></div>
+            <figcaption>1. Contacts and groups on Home</figcaption>
+          </figure>
+          <figure class="gallery-item" style="margin:0;">
+            <div class="phone-frame" data-bumper="red"><span class="bumper-reflect" aria-hidden="true"></span><div class="phone-screen-wrap"><img src="/assets/screens/en/02-group-chat.jpg?v=20261216a" width="440" height="956" loading="lazy" alt="Group chat with messages from contacts and a Show route link under each message" /></div></div>
+            <figcaption>2. Group chats over radio</figcaption>
+          </figure>
+          <figure class="gallery-item" style="margin:0;">
+            <div class="phone-frame" data-bumper="yellow"><span class="bumper-reflect" aria-hidden="true"></span><div class="phone-screen-wrap"><img src="/assets/screens/en/07-mesh-chat.jpg?v=20261216a" width="440" height="956" loading="lazy" alt="Mesh chat where a message that mentions you is highlighted" /></div></div>
+            <figcaption>3. Mesh, the channel for everyone</figcaption>
+          </figure>
+          <figure class="gallery-item" style="margin:0;">
+            <div class="phone-frame" data-bumper="graphite"><span class="bumper-reflect" aria-hidden="true"></span><div class="phone-screen-wrap"><img src="/assets/screens/en/06-route-helpers.jpg?v=20261216a" width="440" height="956" loading="lazy" alt="Route sheet showing the helpers a message travelled through" /></div></div>
+            <figcaption>4. See how a message travelled</figcaption>
+          </figure>
+          <figure class="gallery-item" style="margin:0;">
+            <div class="phone-frame" data-bumper="orange"><span class="bumper-reflect" aria-hidden="true"></span><div class="phone-screen-wrap"><img src="/assets/screens/en/03-offline-map.jpg?v=20261215b" width="440" height="956" loading="lazy" alt="Offline map with streets, contacts, helpers, and route" /></div></div>
+            <figcaption>5. Offline map</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Features -->
+  <section class="reveal">
+    <div class="container">
+      <div class="section-head">
+        <h2>Everything you need, nothing in the way</h2>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Simple radio onboarding</h3>
+          <p>Guided Bluetooth pairing, automatic EU/UK 869.618 MHz preset, and a built-in test radio to try without hardware.</p>
+        </div>
+<div class="card">
+          <h3>Contacts & Discovered nearby</h3>
+          <p>Approve people you know, add contacts by QR code, and see when each person was last heard.</p>
+        </div>
+<div class="card">
+          <h3>Groups and private chats</h3>
+          <p>Message one person privately or create shared groups for family, friends, and neighbours.</p>
+        </div>
+<div class="card">
+          <h3>Helpers and offline maps</h3>
+          <p>Save your local area with street names and offline search, view helpers on the map, and trace message routes.</p>
+        </div>
+<div class="card">
+          <h3>Clear delivery status</h3>
+          <p>See when a message is sent, caught by a helper along the way, and delivered at the other end.</p>
+        </div>
+<div class="card">
+          <h3>English and Danish · Private by design</h3>
+          <p>No accounts, no cloud servers, no tracking. Everything stays on your own radio and phone.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. What you need + official MeshCore resources -->
+  <section class="reveal" id="what-you-need">
+    <div class="container">
+      <div class="section-head">
+        <h2>What you need</h2>
+        <p class="section-lead">An iPhone and a LoRa radio running MeshCore Companion (Bluetooth) firmware. Meshngr sets up the EU/UK 869.618 MHz preset for you automatically.</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>LoRa radio + iPhone</h3>
+          <p>Use any supported LoRa radio running MeshCore Companion (Bluetooth) firmware. It slips into a pocket or backpack and runs for days on a charge — no SIM card, subscription, or account required.</p>
+          <p style="margin-top:12px;">
+            <a href="/getting-started/">Read our step-by-step setup and flashing guide →</a>
+          </p>
+        </div>
+        <div class="card">
+          <h3>Official MeshCore resources</h3>
+          <ul class="resource-list">
+            <li><strong><a href="https://meshcore.co.uk/" target="_blank" rel="noopener">meshcore.co.uk</a></strong> — The official MeshCore project site and list of supported LoRa radios.</li>
+            <li><strong><a href="https://flasher.meshcore.co.uk/" target="_blank" rel="noopener">flasher.meshcore.co.uk</a></strong> — Official browser web flasher. Choose the <em>Companion</em> (Bluetooth) firmware for your device.</li>
+            <li><strong><a href="https://github.com/meshcore-dev/MeshCore" target="_blank" rel="noopener">MeshCore GitHub</a></strong> &amp; <a href="https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md" target="_blank" rel="noopener">FAQ</a> — Source code, releases, and community FAQ.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="disclaimer-note">Meshngr is an independent app and isn't affiliated with the MeshCore project. MeshCore is open source by its community.</p>
+    </div>
+  </section>
+
+  <!-- 7. Privacy promise + FAQ -->
+  <section class="reveal" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>Privacy promise & FAQ</h2>
+        <p class="section-lead">No accounts. No analytics or tracking. Your messages and contacts never leave your own devices.</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Do I need internet or a phone plan?</summary>
+          <p>No. Once the app and your offline map area are downloaded, messages and locations travel purely over LoRa radio between devices.</p>
+        </details>
+<details class="faq-item">
+          <summary>How far does it reach?</summary>
+          <p>Directly between two pocket radios, typically a few hundred metres in dense cities to several kilometres in open country. With well-placed helper repeaters along the way, messages can hop across long distances — sometimes hundreds of kilometres over multiple hops, depending on terrain and placement.</p>
+        </details>
+<details class="faq-item">
+          <summary>Is Meshngr an emergency service?</summary>
+          <p>No — always call 112 (or your local emergency number) whenever mobile service is available. Meshngr is a calm, private backup for everyday outings and preparedness, not a replacement for official emergency services.</p>
+        </details>
+<details class="faq-item">
+          <summary>What is Mesh?</summary>
+          <p>Mesh is the public channel that everyone on the same radio settings hears. It is at the top of Home, in its own section. Long-press it to mute it or to choose a Mesh region.</p>
+        </details>
+<details class="faq-item">
+          <summary>Does a Mesh region stop me from hearing other messages?</summary>
+          <p>No. A region only limits how far the messages your radio sends travel through repeaters. Your radio still picks up every message that reaches it. Choose No filter if you don't want to limit what you send.</p>
+        </details>
+<details class="faq-item">
+          <summary>Does it work with Meshtastic?</summary>
+          <p>No. Meshngr talks to LoRa radios running MeshCore Companion (Bluetooth) firmware. See the official MeshCore site or web flasher for the full list of supported radios.</p>
+        </details>
+<details class="faq-item">
+          <summary>What does it cost?</summary>
+          <p>The Meshngr app is free. You only need a LoRa radio running MeshCore Companion firmware.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a class="wordmark" href="/"><img src="/favicon.svg" width="24" height="24" alt="" aria-hidden="true" />meshngr</a>
+        <p style="margin-top:10px;color:#9FB0CC;">Private messaging and offline maps over pocket LoRa radios — for family, friends, and neighbours.</p>
+        <p style="margin-top:10px;"><a href="mailto:support@meshngr.com">support@meshngr.com</a></p>
+      </div>
+      <div class="footer-col">
+        <h4>Meshngr</h4>
+        <ul>
+          <li><a href="/getting-started/">Getting started</a></li>
+          <li><a href="/support/">Support</a></li>
+          <li><a href="/privacy/">Privacy policy</a></li>
+          <li><a href="https://github.com/Mbo7682/family-meshcore-app" target="_blank" rel="noopener">GitHub</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>MeshCore resources</h4>
+        <ul>
+          <li><a href="https://meshcore.co.uk/" target="_blank" rel="noopener">MeshCore project site (supported radios)</a></li>
+          <li><a href="https://flasher.meshcore.co.uk/" target="_blank" rel="noopener">MeshCore web flasher (Companion)</a></li>
+          <li><a href="https://github.com/meshcore-dev/MeshCore" target="_blank" rel="noopener">MeshCore GitHub</a></li>
+          <li><a href="https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md" target="_blank" rel="noopener">MeshCore FAQ & docs</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Language</h4>
+        <ul>
+          <li><a href="/dk/" lang="da">Skift til Dansk</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© Meshngr</span>
+      <span>Meshngr is an independent app and isn't affiliated with the MeshCore project. MeshCore is open source by its community.</span>
+    </div>
+  </div>
+</footer>
+<script src="/assets/site.js?v=20261214d" defer></script>
+<script src="/assets/live-map.js?v=20261215i" defer></script>
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kom i gang med Meshngr</title>
+  <meta name="description" content="Trin-for-trin-guide til Meshngr: MeshCore Companion-flashing, Bluetooth-parring, kontakter, grupper, hjælpere og offline-kort." />
+  <link rel="canonical" href="https://meshngr.com/dk/kom-i-gang/" />
+  <link rel="alternate" hreflang="en" href="https://meshngr.com/getting-started/" />
+  <link rel="alternate" hreflang="da" href="https://meshngr.com/dk/kom-i-gang/" />
+  <link rel="alternate" hreflang="x-default" href="https://meshngr.com/getting-started/" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Meshngr" />
+  <meta property="og:title" content="Kom i gang med Meshngr" />
+  <meta property="og:description" content="Trin-for-trin-guide til Meshngr: MeshCore Companion-flashing, Bluetooth-parring, kontakter, grupper, hjælpere og offline-kort." />
+  <meta property="og:url" content="https://meshngr.com/dk/kom-i-gang/" />
+  <meta property="og:image" content="https://meshngr.com/assets/og-card.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Kom i gang med Meshngr" />
+  <meta name="twitter:description" content="Trin-for-trin-guide til Meshngr: MeshCore Companion-flashing, Bluetooth-parring, kontakter, grupper, hjælpere og offline-kort." />
+  <meta name="twitter:image" content="https://meshngr.com/assets/og-card.jpg" />
+  <link rel="stylesheet" href="/assets/site.css?v=20261215g" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="wordmark" href="/dk/" aria-label="Meshngr"><img src="/favicon.svg" width="26" height="26" alt="" aria-hidden="true" />meshngr</a>
+    <div class="header-right">
+      <nav class="nav-links" aria-label="Hovednavigation">
+        <a href="/dk/kom-i-gang/" aria-current="page">Kom i gang</a>
+        <a href="/dk/support/">Support</a>
+        <a href="/dk/privatliv/">Privatliv</a>
+      </nav>
+      <a class="lang-pill" href="/getting-started/" lang="en">English</a>
+      <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav-panel" aria-label="Menu">☰</button>
+    </div>
+  </div>
+  <nav id="mobile-nav-panel" class="mobile-nav" aria-label="Mobilnavigation">
+    <a href="/dk/kom-i-gang/" aria-current="page">Kom i gang</a>
+        <a href="/dk/support/">Support</a>
+        <a href="/dk/privatliv/">Privatliv</a>
+  </nav>
+</header>
+
+<main class="container" style="padding-top:44px;padding-bottom:64px;">
+  <div class="section-head">
+    <span class="eyebrow">Trin for trin</span>
+    <h1>Kom i gang med Meshngr</h1>
+    <p class="section-lead">Fra parring og kontakter til grupper, hjælpere og offline-kort.</p>
+  </div>
+
+  <div class="guide-step">
+    <div>
+      <span class="step-num">1</span>
+      <h3>Klargør og flash din radio (MeshCore Companion)</h3>
+      <p style="margin:0;color:#C5D0E3;">Du skal bruge en LoRa-radio, der kører MeshCore <strong>Companion (Bluetooth)</strong>-firmware. Se listen over understøttede radioer på <a href="https://meshcore.co.uk/" target="_blank" rel="noopener">meshcore.co.uk</a>, tilslut din radio via USB på en computer, åbn <a href="https://flasher.meshcore.co.uk/" target="_blank" rel="noopener">flasher.meshcore.co.uk</a>, og vælg <em>Companion</em>-firmwaren til din model. Læs mere på <a href="https://github.com/meshcore-dev/MeshCore" target="_blank" rel="noopener">MeshCore GitHub</a> (<a href="https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md" target="_blank" rel="noopener">FAQ</a>). Lad radioen helt op før brug.</p>
+    </div>
+    
+  </div>
+<div class="guide-step with-shot">
+    <div>
+      <span class="step-num">2</span>
+      <h3>Klargør radioen i appen (velkomstguide og parring)</h3>
+      <p style="margin:0;color:#C5D0E3;">Hent Meshngr på din iPhone (eller tryk <em>Prøv uden radio (testradio)</em> for at afprøve appen først). Tænd radioen, hold den tæt på telefonen, giv Bluetooth-tilladelse, vælg den under <em>Radioer i nærheden</em> og tryk <em>Forbind</em>. Vælg dit navn – Meshngr sætter automatisk EU/UK 869,618 MHz-forudindstillingen for dig. Første gang en ny radio forbindes, kan du på skærmen Radioindstillinger tjekke radionavn, frekvensforudindstilling, Mesh-region og deling af placering. Tryk Gem eller Spring over – du kan ændre det hele senere i Indstillinger.</p>
+    </div>
+    <div class="phone-frame" data-bumper="yellow"><span class="bumper-reflect" aria-hidden="true"></span><div class="phone-screen-wrap"><img src="/assets/screens/da/04-wizard-pairing.jpg?v=20261215b" width="440" height="956" loading="lazy" alt="Klargør radioen i appen (velkomstguide og parring)" /></div></div>
+  </div>
+<div class="guide-step with-shot">
+    <div>
+      <span class="step-num">3</span>
+      <h3>Find og godkend kontakter</h3>
+      <p style="margin:0;color:#C5D0E3;">Nye radioer i nærheden vises under <em>Fundet i nærheden</em> på hjemmeskærmen. Godkend dem du kender, eller scan hinandens QR-kode for at tilføje kontakter direkte.</p>
+    </div>
+    <div class="phone-frame" data-bumper="green"><span class="bumper-reflect" aria-hidden="true"></span><div class="phone-screen-wrap"><img src="/assets/screens/da/01-home.jpg?v=20261216a" width="440" height="956" loading="lazy" alt="Find og godkend kontakter" /></div></div>
+  </div>
+<div class="guide-step with-shot">
+    <div>
+      <span class="step-num">4</span>
+      <h3>Opret og del grupper</h3>
+      <p style="margin:0;color:#C5D0E3;">Tryk på <em>+</em> på hjemmeskærmen for at oprette eller deltage i en gruppe til familie, venner eller naboer. Send din første besked og følg status: <em>Sender…</em> → <em>Sendt</em> → <em>Fanget af hjælper</em> → <em>Leveret</em>.</p>
+    </div>
+    <div class="phone-frame" data-bumper="red"><span class="bumper-reflect" aria-hidden="true"></span><div class="phone-screen-wrap"><img src="/assets/screens/da/02-group-chat.jpg?v=20261216a" width="440" height="956" loading="lazy" alt="Opret og del grupper" /></div></div>
+  </div>
+<div class="guide-step with-shot">
+    <div>
+      <span class="step-num">5</span>
+      <h3>Forbind via hjælpere og offline-kort</h3>
+      <p style="margin:0;color:#C5D0E3;">Åbn kortet fra knappen øverst til højre. Meshngr henter automatisk dit nærområde med vejnavne og offline-søgning, viser godkendte kontakter og lokale hjælpere (repeatere) på kortet, og lader dig se beskedens rute.</p>
+    </div>
+    <div class="phone-frame" data-bumper="orange"><span class="bumper-reflect" aria-hidden="true"></span><div class="phone-screen-wrap"><img src="/assets/screens/da/03-offline-map.jpg?v=20261215b" width="440" height="956" loading="lazy" alt="Forbind via hjælpere og offline-kort" /></div></div>
+  </div>
+
+  <section style="padding-top:36px;">
+    <h2>Gode råd til bedste rækkevidde</h2>
+    <div class="grid-2" style="margin-top:16px;">
+      <div class="card">
+        <h3>Hold radioen tændt og højt placeret</h3>
+        <p>LoRa-signaler elsker frit udsyn. Læg radioen i en vindueskarm derhjemme eller øverst i rygsækken på tur. Hjælpere (repeatere) i området forlænger rækkevidden automatisk.</p>
+      </div>
+      <div class="card">
+        <h3>Hvad leveringsikonerne betyder</h3>
+        <p><strong>◷</strong> Sender · <strong>✓</strong> Sendt fra din radio · <strong>((•))</strong> Fanget af en hjælper · <strong>✓✓</strong> Leveret hos modtageren · <strong>!</strong> Ikke bekræftet (tryk Send igen).</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:36px;">
+    <h2>Fejlfinding</h2>
+    <div class="faq-list" style="margin-top:16px;">
+      <details class="faq-item">
+        <summary>Radioen bliver ikke fundet ved parring</summary>
+        <p>Tjek at radioen er tændt, opladet og kører MeshCore Companion (Bluetooth)-firmware. Sørg for at Bluetooth er slået til på telefonen, og giv Meshngr Bluetooth-tilladelse i Indstillinger.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Beskeder bliver ikke leveret</summary>
+        <p>Flyt radioen tættere på et vindue eller højere op, og tjek at begge radioer bruger samme forudindstilling (EU/UK Narrow 869,618 MHz). Tryk på "Fortæl alle, at jeg er her" under Indstillinger, hvis du lige har flyttet dig.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Batteriet løber hurtigere tør end forventet</summary>
+        <p>Løbende GPS-sporing bruger mere strøm på radioen. Brug telefonens placering mens appen er åben (standard i Meshngr), så din radio holder strøm i flere dage.</p>
+      </details>
+    </div>
+    <p class="disclaimer-note">Meshngr er en uafhængig app og er ikke tilknyttet MeshCore-projektet. MeshCore er open source udviklet af dets fællesskab.</p>
+  </section>
+</main>
+
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a class="wordmark" href="/dk/"><img src="/favicon.svg" width="24" height="24" alt="" aria-hidden="true" />meshngr</a>
+        <p style="margin-top:10px;color:#9FB0CC;">Private beskeder og offline-kort via små LoRa-radioer – til familie, venner og naboer.</p>
+        <p style="margin-top:10px;"><a href="mailto:support@meshngr.com">support@meshngr.com</a></p>
+      </div>
+      <div class="footer-col">
+        <h4>Meshngr</h4>
+        <ul>
+          <li><a href="/dk/kom-i-gang/">Kom i gang</a></li>
+          <li><a href="/dk/support/">Support</a></li>
+          <li><a href="/dk/privatliv/">Privatlivspolitik</a></li>
+          <li><a href="https://github.com/Mbo7682/family-meshcore-app" target="_blank" rel="noopener">GitHub</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>MeshCore-ressourcer</h4>
+        <ul>
+          <li><a href="https://meshcore.co.uk/" target="_blank" rel="noopener">MeshCore-projektsiden (understøttede radioer)</a></li>
+          <li><a href="https://flasher.meshcore.co.uk/" target="_blank" rel="noopener">MeshCore web-flasher (Companion)</a></li>
+          <li><a href="https://github.com/meshcore-dev/MeshCore" target="_blank" rel="noopener">MeshCore GitHub</a></li>
+          <li><a href="https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md" target="_blank" rel="noopener">MeshCore FAQ og dokumentation</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Sprog</h4>
+        <ul>
+          <li><a href="/getting-started/" lang="en">Switch to English</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© Meshngr</span>
+      <span>Meshngr er en uafhængig app og er ikke tilknyttet MeshCore-projektet. MeshCore er open source udviklet af dets fællesskab.</span>
+    </div>
+  </div>
+</footer>
+<script src="/assets/site.js?v=20261214b" defer></script>
+</body>
+</html>
