@@ -42,7 +42,7 @@ Your message starts with you and hops from helper to helper, from across town to
 
 ## Features
 
-- **Simple radio onboarding:** guided Bluetooth pairing, the EU/UK 869.618 MHz preset set automatically, and a built-in test radio to try the app without hardware.
+- **Simple radio onboarding:** guided Bluetooth pairing that keeps your radio's own settings (a radio with none yet gets the preset for where you are, such as EU/UK 869.618 MHz), and a built-in test radio to try the app without hardware.
 - **Contacts and Discovered nearby:** approve people you know, add contacts by QR code, and see when each person was last heard.
 - **Groups and private chats:** message one person privately or create shared groups for friends and neighbours.
 - **Helpers and offline maps:** save your local area with street names and offline search, see helpers on the map, and trace message routes.
