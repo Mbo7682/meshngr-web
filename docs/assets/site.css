@@ -1127,3 +1127,23 @@ details.faq-item p {
 .map-live-cta-wrap { display: flex; justify-content: center; margin: -8px 0 28px; }
 .map-live-cta { border-color: var(--orange); color: var(--cream); }
 .map-live-cta .map-live-cta-icon { color: var(--orange); flex: none; }
+
+/* Homepage hero: two matched CTAs + guide text link */
+.hero-cta .hero-btn { justify-content: center; text-align: center; min-height: 48px; box-sizing: border-box; }
+.hero-btn.is-pending { cursor: default; color: var(--cream-soft); }
+.hero-btn.is-pending:hover { border-color: var(--navy-border); }
+.hero-guide-link { margin: 16px 0 0; font-size: 15px; color: var(--cream-soft); }
+.hero-guide-link a { color: var(--orange); font-weight: 600; display: inline-block; padding: 6px 0; }
+@media (max-width: 759px) {
+  .hero { padding: 28px 0 40px; }
+  .hero .hero-grid { gap: 28px; }
+  .hero h1 { margin-bottom: 12px; }
+  .hero .hero-sub { margin-bottom: 20px; }
+  .hero-cta { flex-direction: column; align-items: stretch; gap: 10px; }
+  .hero-cta .hero-btn { width: 100%; }
+  .hero-guide-link { margin-top: 12px; }
+}
+@media (min-width: 760px) {
+  .hero-cta { flex-wrap: nowrap; }
+  .hero-cta .hero-btn { flex: 1 1 0; max-width: 280px; }
+}
