@@ -109,6 +109,17 @@
         position: relative;
       }
 
+      /* Mobile: iOS 26 Safari tints the status bar from the page background, so paint
+         html/body with the header colour; #root stays navy so the bottom stays navy. */
+      @media (max-width: 767px) {
+        html, body {
+          background-color: var(--meshngr-chrome-color, #2D174D) !important;
+        }
+        .phone-screen, #root {
+          background-color: #0D1930;
+        }
+      }
+
       /* Desktop phone frame / bumper (>= 768px) */
       @media (min-width: 768px) {
         body {
@@ -359,6 +370,6 @@
         }
       })();
     </script>
-    <script src="/demo/_expo/static/js/web/index-740e867bfa2093438cc17049052992bc.js" defer></script>
+    <script src="/demo/_expo/static/js/web/index-ff6a406e5e5c02050f4a3d9055eef10e.js" defer></script>
   </body>
 </html>
