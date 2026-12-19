@@ -1,0 +1,25 @@
+{
+  "name": "Meshngr Interactive Demo",
+  "short_name": "Meshngr",
+  "description": "Try Meshngr's built-in Test Radio, group messaging, Mailbox, Mesh channel, and offline map right in your browser.",
+  "start_url": "/demo/",
+  "scope": "/demo/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0D1930",
+  "theme_color": "#0D1930",
+  "icons": [
+    {
+      "src": "/demo/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/demo/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

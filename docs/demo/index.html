@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, shrink-to-fit=no" />
+    <title>Meshngr – Interactive Web Demo</title>
+    <meta name="description" content="Try Meshngr right in your browser with the built-in Test Radio, group chats, Mailbox, Mesh channel, and offline map." />
+    <meta name="theme-color" content="#0D1930" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Meshngr" />
+    <link rel="canonical" href="https://meshngr.com/demo/" />
+    <link rel="manifest" href="/demo/manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" href="/demo/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/demo/icons/apple-touch-icon.png" />
+    <link rel="preload" href="/demo/_expo/static/css/maplibre-gl-251fdbfda84eb147f0a36795135ef43b.css" as="style" />
+    <link rel="stylesheet" href="/demo/_expo/static/css/maplibre-gl-251fdbfda84eb147f0a36795135ef43b.css" />
+    <style id="expo-reset">
+      @font-face {
+        font-family: 'IBM Plex Sans';
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: url('/assets/fonts/ibm-plex-sans-latin-400.woff2') format('woff2');
+      }
+      @font-face {
+        font-family: 'IBM Plex Sans';
+        font-style: normal;
+        font-weight: 500;
+        font-display: swap;
+        src: url('/assets/fonts/ibm-plex-sans-latin-500.woff2') format('woff2');
+      }
+      @font-face {
+        font-family: 'IBM Plex Sans';
+        font-style: normal;
+        font-weight: 600;
+        font-display: swap;
+        src: url('/assets/fonts/ibm-plex-sans-latin-600.woff2') format('woff2');
+      }
+      @font-face {
+        font-family: 'IBM Plex Sans';
+        font-style: normal;
+        font-weight: 700;
+        font-display: swap;
+        src: url('/assets/fonts/ibm-plex-sans-latin-700.woff2') format('woff2');
+      }
+
+      *, *::before, *::after {
+        box-sizing: border-box;
+      }
+
+      html, body {
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        background-color: #0D1930;
+        color: #FAF3E0;
+        font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        overflow: hidden;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .demo-shell {
+        height: 100%;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .demo-topbar,
+      .demo-footnote,
+      .phone-island {
+        display: none;
+      }
+
+      .demo-stage {
+        flex: 1;
+        min-height: 0;
+        display: flex;
+        width: 100%;
+        height: 100%;
+      }
+
+      .phone-bumper {
+        flex: 1;
+        width: 100%;
+        height: 100%;
+        display: flex;
+      }
+
+      .phone-screen {
+        flex: 1;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        position: relative;
+        overflow: hidden;
+        background: #0D1930;
+      }
+
+      #root {
+        display: flex;
+        flex: 1;
+        width: 100%;
+        height: 100%;
+        min-height: 0;
+        position: relative;
+      }
+
+      /* Desktop phone frame / bumper (>= 768px) */
+      @media (min-width: 768px) {
+        body {
+          background:
+            radial-gradient(900px 600px at 50% 0%, rgba(255, 122, 26, 0.10), transparent 60%),
+            radial-gradient(700px 500px at 85% 100%, rgba(38, 61, 105, 0.35), transparent 60%),
+            #0D1930;
+        }
+
+        .demo-shell {
+          align-items: center;
+          justify-content: space-between;
+          padding: 14px 24px 16px;
+          gap: 12px;
+        }
+
+        .demo-topbar {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          width: 100%;
+          max-width: 920px;
+          gap: 16px;
+          flex-shrink: 0;
+        }
+
+        .demo-brand {
+          display: inline-flex;
+          align-items: center;
+          gap: 10px;
+          color: #FAF3E0;
+          text-decoration: none;
+          font-weight: 700;
+          font-size: 18px;
+          letter-spacing: -0.02em;
+        }
+
+        .demo-badge {
+          font-size: 11px;
+          font-weight: 700;
+          letter-spacing: 0.06em;
+          text-transform: uppercase;
+          color: #FF7A1A;
+          background: rgba(255, 122, 26, 0.14);
+          border: 1px solid rgba(255, 122, 26, 0.35);
+          border-radius: 999px;
+          padding: 3px 9px;
+        }
+
+        .demo-actions {
+          display: flex;
+          align-items: center;
+          gap: 10px;
+        }
+
+        .demo-btn {
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+          min-height: 44px;
+          padding: 0 16px;
+          border-radius: 12px;
+          font-family: inherit;
+          font-size: 14px;
+          font-weight: 600;
+          text-decoration: none;
+          cursor: pointer;
+          transition: opacity 0.15s ease, transform 0.15s ease;
+          border: 1px solid transparent;
+        }
+
+        .demo-btn:hover {
+          opacity: 0.92;
+        }
+
+        .demo-btn:active {
+          transform: scale(0.98);
+        }
+
+        .demo-btn-ghost {
+          background: rgba(21, 37, 68, 0.85);
+          border-color: #263D69;
+          color: #FAF3E0;
+        }
+
+        .demo-btn-primary {
+          background: #FF7A1A;
+          color: #0D1930;
+          font-weight: 700;
+        }
+
+        .demo-stage {
+          align-items: center;
+          justify-content: center;
+        }
+
+        .phone-bumper {
+          flex: 0 0 auto;
+          width: 414px;
+          height: min(824px, calc(100dvh - 116px));
+          padding: 12px;
+          border-radius: 52px;
+          background: linear-gradient(145deg, #FF8E3C 0%, #E85F0C 52%, #B84406 100%);
+          box-shadow:
+            0 28px 70px rgba(3, 8, 20, 0.65),
+            0 0 0 1px rgba(255, 255, 255, 0.16) inset,
+            0 2px 10px rgba(255, 160, 80, 0.3) inset;
+          position: relative;
+        }
+
+        .phone-screen {
+          border-radius: 40px;
+          border: 3px solid #081020;
+          box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.06);
+        }
+
+        .phone-island {
+          display: block;
+          position: absolute;
+          top: 10px;
+          left: 50%;
+          transform: translateX(-50%);
+          width: 96px;
+          height: 22px;
+          border-radius: 999px;
+          background: #060B17;
+          z-index: 20;
+          pointer-events: none;
+          box-shadow: 0 1px 2px rgba(255, 255, 255, 0.08);
+        }
+
+        .demo-footnote {
+          display: block;
+          font-size: 12.5px;
+          color: rgba(250, 243, 224, 0.64);
+          text-align: center;
+          flex-shrink: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <noscript>Please enable JavaScript to try the interactive Meshngr web demo.</noscript>
+    <div class="demo-shell">
+      <header class="demo-topbar">
+        <a class="demo-brand" href="/" data-home-link>
+          <img src="/favicon.svg" width="26" height="26" alt="" aria-hidden="true" />
+          <span>meshngr</span>
+          <span class="demo-badge" data-i18n="badge">Interactive Demo</span>
+        </a>
+        <div class="demo-actions">
+          <button type="button" class="demo-btn demo-btn-ghost" id="demo-reset-btn" data-i18n="reset">
+            Reset demo
+          </button>
+          <a
+            class="demo-btn demo-btn-primary"
+            href="https://apps.apple.com/app/id6846440189"
+            target="_blank"
+            rel="noopener"
+            data-i18n="cta"
+          >
+            Coming soon to the App Store
+          </a>
+        </div>
+      </header>
+
+      <main class="demo-stage">
+        <div class="phone-bumper">
+          <div class="phone-screen">
+            
+            <div id="root"></div>
+          </div>
+        </div>
+      </main>
+
+      <footer class="demo-footnote" data-i18n="footnote">
+        Simulated Test Radio running locally in your browser · Real Bluetooth radios connect in the iPhone &amp; Mac apps.
+      </footer>
+    </div>
+
+    <script>
+      (function () {
+        // Localize outer desktop shell chrome (EN / DA / DE)
+        var params = new URLSearchParams(window.location.search);
+        var qLang = (params.get('lang') || '').toLowerCase();
+        var navLang = (navigator.language || 'en').toLowerCase();
+        var lang = qLang === 'da' || qLang === 'de' || qLang === 'en'
+          ? qLang
+          : navLang.startsWith('da')
+            ? 'da'
+            : navLang.startsWith('de')
+              ? 'de'
+              : 'en';
+        document.documentElement.lang = lang;
+
+        var copy = {
+          en: {
+            badge: 'Interactive Demo',
+            reset: 'Reset demo',
+            cta: 'Coming soon to the App Store',
+            footnote: 'Simulated Test Radio running locally in your browser · Real Bluetooth radios connect in the iPhone & Mac apps.',
+            home: '/',
+          },
+          da: {
+            badge: 'Interaktiv demo',
+            reset: 'Nulstil demo',
+            cta: 'Kommer snart i App Store',
+            footnote: 'Simuleret testradio der kører lokalt i din browser · Rigtige Bluetooth-radioer forbindes i iPhone- og Mac-appen.',
+            home: '/dk/',
+          },
+          de: {
+            badge: 'Interaktive Demo',
+            reset: 'Demo zurücksetzen',
+            cta: 'Bald im App Store',
+            footnote: 'Simuliertes Test-Radio lokal im Browser · Echte Bluetooth-Radios werden in der iPhone- und Mac-App verbunden.',
+            home: '/de/',
+          },
+        }[lang];
+
+        document.querySelectorAll('[data-i18n]').forEach(function (el) {
+          var key = el.getAttribute('data-i18n');
+          if (copy[key]) el.textContent = copy[key];
+        });
+        var homeLink = document.querySelector('[data-home-link]');
+        if (homeLink && copy.home) homeLink.setAttribute('href', copy.home);
+
+        // Reset demo button wired to window.__meshngrDemo.reset() with fallback
+        var resetBtn = document.getElementById('demo-reset-btn');
+        if (resetBtn) {
+          resetBtn.addEventListener('click', function () {
+            if (window.__meshngrDemo && typeof window.__meshngrDemo.reset === 'function') {
+              window.__meshngrDemo.reset();
+              return;
+            }
+            try {
+              indexedDB.deleteDatabase('family-mesh-persist');
+              indexedDB.deleteDatabase('family-mesh-map');
+            } catch (_) {}
+            setTimeout(function () { window.location.reload(); }, 150);
+          });
+        }
+
+        // Register lightweight PWA service worker
+        if ('serviceWorker' in navigator) {
+          window.addEventListener('load', function () {
+            navigator.serviceWorker.register('/demo/sw.js', { scope: '/demo/' }).catch(function () {});
+          });
+        }
+      })();
+    </script>
+    <script src="/demo/_expo/static/js/web/index-61f9ace80a8433b234f42ce67ba7ea51.js" defer></script>
+  </body>
+</html>
