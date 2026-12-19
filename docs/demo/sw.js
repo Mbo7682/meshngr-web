@@ -1,4 +1,4 @@
-const CACHE_NAME = 'meshngr-demo-v1';
+const CACHE_NAME = 'meshngr-demo-v2';
 const SHELL_ASSETS = [
   '/demo/',
   '/demo/manifest.webmanifest',
