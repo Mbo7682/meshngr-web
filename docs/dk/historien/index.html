@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Historien bag Meshngr – Meshngr</title>
+  <meta name="description" content="Jeg startede som radioingeniør i den danske hær og ville have en enkel måde at nå min datter 150 km væk, hvis mobilnettet gik ned. Derfor byggede jeg Meshngr." />
+  <link rel="canonical" href="https://meshngr.com/dk/historien/" />
+  <link rel="alternate" hreflang="en" href="https://meshngr.com/story/" />
+  <link rel="alternate" hreflang="da" href="https://meshngr.com/dk/historien/" />
+  <link rel="alternate" hreflang="de" href="https://meshngr.com/de/geschichte/" />
+  <link rel="alternate" hreflang="x-default" href="https://meshngr.com/story/" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Meshngr" />
+  <meta property="og:locale" content="da_DK" />
+  <meta property="og:title" content="Hvorfor jeg byggede Meshngr" />
+  <meta property="og:description" content="Jeg startede som radioingeniør i den danske hær og ville have en enkel måde at nå min datter 150 km væk, hvis mobilnettet gik ned. Derfor byggede jeg Meshngr." />
+  <meta property="og:url" content="https://meshngr.com/dk/historien/" />
+  <meta property="og:image" content="https://meshngr.com/assets/og-card.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Hvorfor jeg byggede Meshngr" />
+  <meta name="twitter:description" content="Jeg startede som radioingeniør i den danske hær og ville have en enkel måde at nå min datter 150 km væk, hvis mobilnettet gik ned. Derfor byggede jeg Meshngr." />
+  <meta name="twitter:image" content="https://meshngr.com/assets/og-card.jpg" />
+  <link rel="stylesheet" href="/assets/site.css?v=20261221c" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="wordmark" href="/dk/" aria-label="Meshngr"><img src="/favicon.svg" width="26" height="26" alt="" aria-hidden="true" />meshngr</a>
+    <div class="header-right">
+      <nav class="nav-links" aria-label="Hovednavigation">
+        <a href="/demo/?lang=da">Demo</a>
+        <a href="/dk/kom-i-gang/">Kom i gang</a>
+        <a href="/dk/historien/" aria-current="page">Historien</a>
+        <a href="/dk/support/">Support</a>
+        <a href="/dk/privatliv/">Privatliv</a>
+      </nav>
+      <div class="lang-switch" role="navigation" aria-label="Sprog">
+        <a class="lang-pill" href="/story/" lang="en">EN</a>
+        <a class="lang-pill is-active" href="/dk/historien/" lang="da" aria-current="page">DA</a>
+        <a class="lang-pill" href="/de/geschichte/" lang="de">DE</a>
+      </div>
+      <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav-panel" aria-label="Menu">☰</button>
+    </div>
+  </div>
+  <nav id="mobile-nav-panel" class="mobile-nav" aria-label="Mobilnavigation">
+    <a href="/demo/?lang=da">Demo</a>
+    <a href="/dk/kom-i-gang/">Kom i gang</a>
+    <a href="/dk/historien/" aria-current="page">Historien</a>
+    <a href="/dk/support/">Support</a>
+    <a href="/dk/privatliv/">Privatliv</a>
+  </nav>
+</header>
+
+<main class="container prose story-page">
+  <article>
+    <span class="eyebrow">Historien</span>
+    <h1>Hvorfor jeg byggede Meshngr</h1>
+    <p class="story-lead">Det hele begyndte med et helt enkelt spørgsmål: hvis mobilnettet gik ned i morgen, hvordan ville jeg så lige få fat i min datter 150 km væk?</p>
+
+    <div class="story-body">
+      <p>For år tilbage startede jeg i den danske hær som radioingeniør. Selvom jeg siden har arbejdet med meget andet, har jeg aldrig rigtig sluppet fascinationen af radio og af kommunikation, der bliver ved med at virke, når den almindelige infrastruktur ikke gør. Når næsten alt i hverdagen afhænger af mobilmaster, strøm og servere i skyen, er der noget rart ved at vide, at to små radioer stadig kan tale sammen helt uden mellemled.</p>
+
+      <p>Min familie bor spredt rundt i landet, blandt andet min datter som bor omkring 150 km fra mig. På en almindelig dag føles det tæt på, men det er også langt nok til, at man tænker over det, hvis mobilnettet eller internettet en dag skulle være nede. Jeg ville gerne have en enkel, driftsikker nødløsning, hvor både bedsteforældre og børn kan holde kontakten uden alt det tekniske bøvl.</p>
+
+      <h2>Fantastiske radioer, bygget til teknikere</h2>
+      <p>Da jeg begyndte at kigge på LoRa-radioer og MeshCore, blev jeg ret begejstret. Hardwaren er lille, til at betale og kører i dagevis på et lille batteri. Og både i Danmark og rundt omkring i Europa vokser et stærkt fællesskab, som sætter repeatere op og bygger reel dækning. Teknologien var der allerede.</p>
+
+      <p>Udfordringen var softwaren. De eksisterende apps var tydeligvis lavet af radiofolk til radiofolk. Hvis man elsker at skrue på frekvenser og læse signallogs, fungerer de fint. Men hvis man bare vil stikke en radio i hånden på et familiemedlem og sige "åbn den her app og skriv til mig", var der for meget friktion. Ingen burde skulle sætte sig ind i radioteknik bare for at sende en besked.</p>
+
+      <h2>En hverdags-messenger til MeshCore</h2>
+      <p>Derfor byggede jeg Meshngr. Tanken var enkel: at tage alt det gode fra MeshCore og pakke det ind i en app, der føles som de beskedapps, folk allerede kender. Åbn appen, se dine kontakter og grupper, kig på et offline-kort og send en besked.</p>
+
+      <p>Meshngr er bygget med dansk, engelsk og tysk fra start, og har offline-kort, som du kan hente på forhånd, så intet kræver internetforbindelse. Her er ingen brugerkonti, ingen cloud-servere og ingen sporing. Dine beskeder bliver mellem din enhed og din radio. Og appen er et enkelt engangskøb uden abonnement. Den ligger klar til iPhone nu, og Mac-appen er på vej, så snart den er igennem App Store-gennemgangen.</p>
+
+      <p>Jeg byggede Meshngr til min egen familie først, så alle generationer kan skrive sammen uden alt det tekniske bøvl, og jeg håber, den kan gøre beskeder uden net lige så naturlige for din.</p>
+    </div>
+
+    <div class="story-signoff">
+      <p>De bedste hilsner,</p>
+      <p class="story-author">Michael Bruun Østergaard</p>
+      <p class="story-role">Stifter af Meshngr, Danmark</p>
+    </div>
+
+    <section class="story-cta-box" aria-label="Prøv Meshngr">
+      <h2>Prøv hvordan Meshngr føles</h2>
+      <p class="story-cta-copy">Hent appen til iPhone, eller prøv den interaktive demo direkte i browseren helt uden radio.</p>
+      <div class="cta-row">
+        <a class="btn-primary" href="https://apps.apple.com/app/meshngr/id6846440189" target="_blank" rel="noopener noreferrer">Hent i App Store</a>
+        <a class="btn-secondary" href="/demo/?lang=da">Prøv live-demoen</a>
+      </div>
+      <p class="hero-platform-note">Klar nu til iPhone · Mac-app kommer snart (afventer App Store-gennemgang)</p>
+      <p class="hero-guide-link">Ny med LoRa-radioer? <a href="/dk/kom-i-gang/">Læs kom-i-gang-guiden <span aria-hidden="true">→</span></a></p>
+    </section>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a class="wordmark" href="/dk/"><img src="/favicon.svg" width="24" height="24" alt="" aria-hidden="true" />meshngr</a>
+        <p style="margin-top:10px;color:#9FB0CC;">Private beskeder og offline-kort via små LoRa-radioer – til venner og naboer.</p>
+        <p style="margin-top:10px;"><a href="mailto:support@meshngr.com">support@meshngr.com</a></p>
+      </div>
+      <div class="footer-col">
+        <h4>Meshngr</h4>
+        <ul>
+          <li><a href="/demo/?lang=da">Demo</a></li>
+          <li><a href="/dk/kom-i-gang/">Kom i gang</a></li>
+          <li><a href="/dk/historien/">Historien</a></li>
+          <li><a href="/dk/support/">Support</a></li>
+          <li><a href="/dk/privatliv/">Privatlivspolitik</a></li>
+          <li><a href="https://github.com/Mbo7682/meshngr-web" target="_blank" rel="noopener">GitHub</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>MeshCore-ressourcer</h4>
+        <ul>
+          <li><a href="https://meshcore.co.uk/" target="_blank" rel="noopener">MeshCore-projektsiden (understøttede radioer)</a></li>
+          <li><a href="https://flasher.meshcore.co.uk/" target="_blank" rel="noopener">MeshCore web-flasher (Companion)</a></li>
+          <li><a href="https://github.com/meshcore-dev/MeshCore" target="_blank" rel="noopener">MeshCore GitHub</a></li>
+          <li><a href="https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md" target="_blank" rel="noopener">MeshCore FAQ og dokumentation</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Sprog</h4>
+        <ul>
+          <li><a href="/story/" lang="en">Switch to English</a></li>
+          <li><a href="/de/geschichte/" lang="de">Auf Deutsch wechseln</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© Meshngr</span>
+      <span>Meshngr er en uafhængig app og er ikke tilknyttet MeshCore-projektet. MeshCore er open source udviklet af dets fællesskab.</span>
+    </div>
+  </div>
+</footer>
+<script src="/assets/site.js?v=20261221c" defer></script>
+</body>
+</html>

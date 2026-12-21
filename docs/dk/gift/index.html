@@ -21,7 +21,7 @@
   <meta name="twitter:title" content="Du har fået Meshngr til iPhone i gave" />
   <meta name="twitter:description" content="Indløs din gratis kopi af Meshngr — off-grid beskeder til MeshCore-radioer på iPhone." />
   <meta name="twitter:image" content="https://meshngr.com/assets/gift-og-da.png" />
-  <link rel="stylesheet" href="/assets/site.css?v=20261221b" />
+  <link rel="stylesheet" href="/assets/site.css?v=20261221c" />
   <style>
     .gift-page {
       padding: clamp(28px, 5vw, 56px) 0 clamp(48px, 7vw, 80px);
@@ -457,6 +457,7 @@
       <nav class="nav-links" aria-label="Primary navigation">
         <a id="nav-demo" href="/demo/">Demo</a>
         <a id="nav-start" href="/getting-started/">Getting started</a>
+        <a id="nav-story" href="/story/">Story</a>
         <a id="nav-support" href="/support/">Support</a>
         <a id="nav-privacy" href="/privacy/">Privacy</a>
       </nav>
@@ -471,6 +472,7 @@
   <nav id="mobile-nav-panel" class="mobile-nav" aria-label="Mobile navigation">
     <a id="mnav-demo" href="/demo/">Demo</a>
     <a id="mnav-start" href="/getting-started/">Getting started</a>
+    <a id="mnav-story" href="/story/">Story</a>
     <a id="mnav-support" href="/support/">Support</a>
     <a id="mnav-privacy" href="/privacy/">Privacy</a>
   </nav>
@@ -588,6 +590,7 @@
         <ul>
           <li><a id="footer-demo" href="/demo/">Demo</a></li>
           <li><a id="footer-start" href="/getting-started/">Getting started</a></li>
+          <li><a id="footer-story" href="/story/">Story</a></li>
           <li><a id="footer-support" href="/support/">Support</a></li>
           <li><a id="footer-privacy" href="/privacy/">Privacy policy</a></li>
           <li><a href="https://github.com/Mbo7682/meshngr-web" target="_blank" rel="noopener">GitHub</a></li>
@@ -654,6 +657,7 @@
       exploreStartDesc: "Pick a MeshCore Companion radio and pair it with your iPhone in minutes.",
       navDemo: "Demo",
       navStart: "Getting started",
+      navStory: "Story",
       navSupport: "Support",
       navPrivacy: "Privacy",
       footerPrivacy: "Privacy policy",
@@ -666,6 +670,7 @@
         home: "/",
         demo: "/demo/",
         start: "/getting-started/",
+        story: "/story/",
         support: "/support/",
         privacy: "/privacy/"
       }
@@ -700,6 +705,7 @@
       exploreStartDesc: "Vælg en MeshCore Companion-radio og par den med din iPhone på få minutter.",
       navDemo: "Demo",
       navStart: "Kom i gang",
+      navStory: "Historien",
       navSupport: "Support",
       navPrivacy: "Privatliv",
       footerPrivacy: "Privatlivspolitik",
@@ -712,6 +718,7 @@
         home: "/dk/",
         demo: "/demo/?lang=da",
         start: "/dk/kom-i-gang/",
+        story: "/dk/historien/",
         support: "/dk/support/",
         privacy: "/dk/privatliv/"
       }
@@ -746,6 +753,7 @@
       exploreStartDesc: "Wähle ein MeshCore-Companion-Funkgerät und kopple es in Minuten mit deinem iPhone.",
       navDemo: "Demo",
       navStart: "Erste Schritte",
+      navStory: "Geschichte",
       navSupport: "Support",
       navPrivacy: "Datenschutz",
       footerPrivacy: "Datenschutzerklärung",
@@ -758,6 +766,7 @@
         home: "/de/",
         demo: "/demo/?lang=de",
         start: "/de/erste-schritte/",
+        story: "/de/geschichte/",
         support: "/de/support/",
         privacy: "/de/datenschutz/"
       }
@@ -846,6 +855,8 @@
   setText("nav-demo", t.navDemo);
   setHref("nav-start", t.routes.start);
   setText("nav-start", t.navStart);
+  setHref("nav-story", t.routes.story);
+  setText("nav-story", t.navStory);
   setHref("nav-support", t.routes.support);
   setText("nav-support", t.navSupport);
   setHref("nav-privacy", t.routes.privacy);
@@ -855,6 +866,8 @@
   setText("mnav-demo", t.navDemo);
   setHref("mnav-start", t.routes.start);
   setText("mnav-start", t.navStart);
+  setHref("mnav-story", t.routes.story);
+  setText("mnav-story", t.navStory);
   setHref("mnav-support", t.routes.support);
   setText("mnav-support", t.navSupport);
   setHref("mnav-privacy", t.routes.privacy);
@@ -866,6 +879,8 @@
   setText("footer-demo", t.navDemo);
   setHref("footer-start", t.routes.start);
   setText("footer-start", t.navStart);
+  setHref("footer-story", t.routes.story);
+  setText("footer-story", t.navStory);
   setHref("footer-support", t.routes.support);
   setText("footer-support", t.navSupport);
   setHref("footer-privacy", t.routes.privacy);
