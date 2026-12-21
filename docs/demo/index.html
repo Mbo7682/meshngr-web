@@ -175,6 +175,40 @@
           gap: 10px;
         }
 
+        .lang-switch {
+          display: inline-flex;
+          align-items: center;
+          gap: 8px;
+          margin-right: 4px;
+        }
+
+        .lang-pill {
+          display: inline-flex;
+          align-items: center;
+          padding: 5px 12px;
+          border-radius: 999px;
+          border: 1px solid #263D69;
+          background: #152544;
+          color: #FAF3E0;
+          font-size: 13px;
+          font-weight: 600;
+          text-decoration: none;
+          white-space: nowrap;
+        }
+
+        .lang-pill:hover {
+          border-color: #FF7A1A;
+          text-decoration: none;
+        }
+
+        .lang-pill.is-active,
+        .lang-pill[aria-current="page"] {
+          background: #FF7A1A;
+          border-color: #FF7A1A;
+          color: #0D1930;
+          font-weight: 700;
+        }
+
         .demo-btn {
           display: inline-flex;
           align-items: center;
@@ -271,6 +305,11 @@
           <span class="demo-badge" data-i18n="badge">Interactive Demo</span>
         </a>
         <div class="demo-actions">
+          <div class="lang-switch" role="navigation" aria-label="Language" id="demo-lang-switch">
+            <a class="lang-pill" data-lang-link="en" href="/demo/?lang=en" lang="en">EN</a>
+            <a class="lang-pill" data-lang-link="da" href="/demo/?lang=da" lang="da">DA</a>
+            <a class="lang-pill" data-lang-link="de" href="/demo/?lang=de" lang="de">DE</a>
+          </div>
           <button type="button" class="demo-btn demo-btn-ghost" id="demo-reset-btn" data-i18n="reset">
             Reset demo
           </button>
@@ -345,6 +384,22 @@
         });
         var homeLink = document.querySelector('[data-home-link]');
         if (homeLink && copy.home) homeLink.setAttribute('href', copy.home);
+
+        var langSwitch = document.getElementById('demo-lang-switch');
+        if (langSwitch) {
+          var langAria = { en: 'Language', da: 'Sprog', de: 'Sprache' }[lang] || 'Language';
+          langSwitch.setAttribute('aria-label', langAria);
+        }
+        document.querySelectorAll('[data-lang-link]').forEach(function (link) {
+          var targetLang = link.getAttribute('data-lang-link');
+          if (targetLang === lang) {
+            link.classList.add('is-active');
+            link.setAttribute('aria-current', 'page');
+          } else {
+            link.classList.remove('is-active');
+            link.removeAttribute('aria-current');
+          }
+        });
 
         // Reset demo button wired to window.__meshngrDemo.reset() with fallback
         var resetBtn = document.getElementById('demo-reset-btn');

@@ -186,6 +186,13 @@ img { max-width: 100%; height: auto; display: block; }
   white-space: nowrap;
 }
 .lang-pill:hover { border-color: var(--orange); text-decoration: none !important; }
+.lang-pill.is-active,
+.lang-pill[aria-current="page"] {
+  background: var(--orange);
+  border-color: var(--orange);
+  color: #0d1930 !important;
+  font-weight: 700 !important;
+}
 .menu-toggle {
   display: none;
   align-items: center;
@@ -216,6 +223,9 @@ img { max-width: 100%; height: auto; display: block; }
 }
 .mobile-nav a:hover, .mobile-nav a[aria-current="page"] { color: var(--cream); text-decoration: none; }
 @media (max-width: 640px) {
+  .header-right { gap: 8px; }
+  .lang-switch { gap: 5px; }
+  .lang-pill { padding: 4px 9px; font-size: 12px !important; }
   .nav-links { display: none; }
   .menu-toggle { display: inline-flex; }
 }
