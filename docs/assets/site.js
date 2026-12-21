@@ -1,7 +1,7 @@
 (function () {
   // Single launch-state constant for App Store CTA badges across all pages.
-  var APP_STORE_LAUNCHED = false;
-  var APP_STORE_URL = 'https://apps.apple.com/app/id6846440189';
+  var APP_STORE_LAUNCHED = true;
+  var APP_STORE_URL = 'https://apps.apple.com/app/meshngr/id6846440189';
 
   document.querySelectorAll('[data-appstore-cta]').forEach(function (el) {
     var lang = document.documentElement.lang;

@@ -1132,7 +1132,8 @@ details.faq-item p {
 .hero-cta .hero-btn { justify-content: center; text-align: center; min-height: 48px; box-sizing: border-box; }
 .hero-btn.is-pending { cursor: default; color: var(--cream-soft); }
 .hero-btn.is-pending:hover { border-color: var(--navy-border); }
-.hero-guide-link { margin: 16px 0 0; font-size: 15px; color: var(--cream-soft); }
+.hero-platform-note { margin: 12px 0 0; font-size: 13.5px; color: var(--cream-soft); opacity: 0.85; }
+.hero-guide-link { margin: 8px 0 0; font-size: 15px; color: var(--cream-soft); }
 .hero-guide-link a { color: var(--orange); font-weight: 600; display: inline-block; padding: 6px 0; }
 @media (max-width: 759px) {
   .hero { padding: 28px 0 40px; }
