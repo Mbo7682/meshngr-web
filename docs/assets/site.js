@@ -95,7 +95,7 @@
   }, 1500);
 })();
 
-// Public support board: open bug + feature issues from Mbo7682/meshngr-web only.
+// Public support board: open bug + feature issues from meshngr/meshngr-web only.
 // Never fetch the private meshngr-app repo. Optional ?demo=1 uses local sample data.
 (function () {
   var board = document.querySelector('[data-support-board]');
@@ -196,14 +196,14 @@
     renderIssues([
       {
         title: 'Sample bug: map pin stays after disconnect',
-        html_url: 'https://github.com/Mbo7682/meshngr-web/issues',
+        html_url: 'https://github.com/meshngr/meshngr-web/issues',
         state: 'open',
         updated_at: '2026-12-16T12:00:00Z',
         labels: [{ name: 'bug' }],
       },
       {
         title: 'Sample feature: export chat as text',
-        html_url: 'https://github.com/Mbo7682/meshngr-web/issues',
+        html_url: 'https://github.com/meshngr/meshngr-web/issues',
         state: 'open',
         updated_at: '2026-12-15T12:00:00Z',
         labels: [{ name: 'feature' }],
@@ -213,7 +213,7 @@
   }
 
   var base =
-    'https://api.github.com/repos/Mbo7682/meshngr-web/issues?state=open&per_page=100&labels=';
+    'https://api.github.com/repos/meshngr/meshngr-web/issues?state=open&per_page=100&labels=';
 
   Promise.all([
     fetch(base + 'bug').then(function (res) {
