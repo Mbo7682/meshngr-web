@@ -433,6 +433,19 @@
         letter-spacing: 0.09em;
       }
     }
+    .feedback-note {
+      margin: 22px auto 0;
+      padding: 16px 20px;
+      border-radius: 14px;
+      border: 1px solid rgba(159, 176, 204, 0.22);
+      background: rgba(255, 255, 255, 0.03);
+      color: #C9D4E6;
+      font-size: 15px;
+      line-height: 1.55;
+      text-align: center;
+    }
+    .feedback-note a { color: #FF7A1A; font-weight: 600; text-decoration: none; }
+    .feedback-note a:hover { text-decoration: underline; }
   </style>
 </head>
 <body>
@@ -536,6 +549,10 @@
           </div>
         </div>
       </section>
+
+      <aside class="feedback-note" aria-label="Feedback">
+        <span id="feedback-lead">Spotted a bug or have ideas to make Meshngr better? Email us at</span> <a href="mailto:experts@meshngr.com">experts@meshngr.com</a>.
+      </aside>
 
       <section class="explore-section" aria-labelledby="explore-heading">
         <h2 class="explore-heading" id="explore-heading">Explore Meshngr</h2>
@@ -643,6 +660,7 @@
       footerTagline: "Private messaging and offline maps over pocket LoRa radios — for friends and neighbours.",
       footerResources: "MeshCore resources",
       footerLang: "Language",
+      feedbackLead: "Spotted a bug or have ideas to make Meshngr better? Email us at",
       footerDisclaimer: "Meshngr is an independent app and isn't affiliated with the MeshCore project. MeshCore is open source by its community.",
       routes: {
         home: "/",
@@ -688,6 +706,7 @@
       footerTagline: "Private beskeder og offlinekort over små LoRa-radioer — til venner og naboer.",
       footerResources: "MeshCore-ressourcer",
       footerLang: "Sprog",
+      feedbackLead: "Fundet en fejl eller gode idéer til at gøre Meshngr bedre? Skriv til os på",
       footerDisclaimer: "Meshngr er en uafhængig app og er ikke tilknyttet MeshCore-projektet. MeshCore er open source fra fællesskabet.",
       routes: {
         home: "/dk/",
@@ -733,6 +752,7 @@
       footerTagline: "Private Nachrichten und Offline-Karten über kompakte LoRa-Funkgeräte — für Freunde und Nachbarn.",
       footerResources: "MeshCore-Ressourcen",
       footerLang: "Sprache",
+      feedbackLead: "Einen Fehler entdeckt oder Ideen, um Meshngr besser zu machen? Schreib uns an",
       footerDisclaimer: "Meshngr ist eine unabhängige App und nicht mit dem MeshCore-Projekt verbunden. MeshCore ist Open Source aus der Community.",
       routes: {
         home: "/de/",
@@ -854,6 +874,7 @@
   setText("footer-resources-heading", t.footerResources);
   setText("footer-lang-heading", t.footerLang);
   setText("footer-disclaimer", t.footerDisclaimer);
+  setText("feedback-lead", t.feedbackLead);
 
   // Explore cards
   setText("explore-heading", t.exploreHeading);
