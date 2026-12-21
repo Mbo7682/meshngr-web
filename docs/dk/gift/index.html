@@ -1,0 +1,966 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Meshngr-gave · Gratis til iPhone</title>
+  <meta name="description" content="Indløs din gratis kopi af Meshngr — off-grid beskeder til MeshCore-radioer på iPhone." />
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Meshngr" />
+  <meta property="og:url" content="https://meshngr.com/dk/gift/" />
+  <meta property="og:title" content="Du har fået Meshngr til iPhone i gave" />
+  <meta property="og:description" content="Indløs din gratis kopi af Meshngr — off-grid beskeder til MeshCore-radioer på iPhone." />
+  <meta property="og:image" content="https://meshngr.com/assets/gift-og-da.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Du har fået Meshngr til iPhone i gave" />
+  <meta name="twitter:description" content="Indløs din gratis kopi af Meshngr — off-grid beskeder til MeshCore-radioer på iPhone." />
+  <meta name="twitter:image" content="https://meshngr.com/assets/gift-og-da.png" />
+  <link rel="stylesheet" href="/assets/site.css?v=20261221b" />
+  <style>
+    .gift-page {
+      padding: clamp(28px, 5vw, 56px) 0 clamp(48px, 7vw, 80px);
+    }
+
+    .gift-shell {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .voucher-card {
+      position: relative;
+      overflow: hidden;
+      border-radius: 24px;
+      background: linear-gradient(155deg, #172b52 0%, #101f3d 48%, #0b162c 100%);
+      border: 1px solid rgba(159, 176, 204, 0.22);
+      box-shadow:
+        0 28px 64px rgba(3, 8, 20, 0.58),
+        0 0 0 1px rgba(255, 255, 255, 0.04) inset;
+      padding: clamp(24px, 4.5vw, 44px);
+    }
+
+    .voucher-bg-art {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 0;
+    }
+
+    .voucher-glow {
+      position: absolute;
+      top: -90px;
+      right: -70px;
+      width: 440px;
+      height: 440px;
+      background: radial-gradient(circle, rgba(255, 122, 26, 0.22) 0%, rgba(255, 122, 26, 0.06) 40%, rgba(255, 122, 26, 0) 70%);
+    }
+
+    .voucher-arcs {
+      position: absolute;
+      top: -40px;
+      right: -30px;
+      width: 420px;
+      height: 420px;
+      opacity: 0.42;
+    }
+
+    .voucher-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .voucher-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: clamp(22px, 3.6vw, 32px);
+    }
+
+    .voucher-brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .voucher-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 13px;
+      flex-shrink: 0;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+    }
+
+    .voucher-brand-name {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--cream);
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+    }
+
+    .voucher-brand-sub {
+      font-size: 0.85rem;
+      color: var(--cream-muted);
+      margin-top: 2px;
+      line-height: 1.35;
+    }
+
+    .voucher-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 122, 26, 0.55);
+      background: rgba(255, 122, 26, 0.11);
+      color: #f6bd89;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .voucher-badge-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--orange);
+      box-shadow: 0 0 8px rgba(255, 122, 26, 0.8);
+      flex-shrink: 0;
+    }
+
+    .voucher-headline {
+      margin: 0 0 12px;
+      font-size: clamp(1.85rem, 5vw, 2.75rem);
+      font-weight: 700;
+      line-height: 1.12;
+      letter-spacing: -0.025em;
+      color: var(--cream);
+      overflow-wrap: anywhere;
+    }
+
+    .voucher-subtitle {
+      margin: 0 0 clamp(22px, 3.6vw, 30px);
+      max-width: 58ch;
+      font-size: clamp(0.98rem, 2.2vw, 1.08rem);
+      line-height: 1.58;
+      color: #d6e0f0;
+    }
+
+    .code-box {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: center;
+      gap: 20px 28px;
+      padding: clamp(18px, 3.2vw, 26px) clamp(18px, 3.6vw, 30px);
+      border-radius: 16px;
+      background: rgba(7, 14, 29, 0.78);
+      border: 1px solid rgba(255, 165, 92, 0.28);
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.24) inset;
+    }
+
+    .code-box-left {
+      min-width: 0;
+    }
+
+    .code-label {
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #f39a4b;
+      margin-bottom: 8px;
+    }
+
+    .code-value {
+      font-family: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      font-size: clamp(1.35rem, 4.4vw, 2.25rem);
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: var(--cream);
+      line-height: 1.2;
+      word-break: break-all;
+      user-select: all;
+    }
+
+    .code-box-right {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 6px;
+      padding-left: 26px;
+      border-left: 1px solid rgba(159, 176, 204, 0.18);
+    }
+
+    .free-pill {
+      display: inline-block;
+      padding: 5px 14px;
+      border-radius: 999px;
+      background: var(--orange);
+      color: #0d1930;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .voucher-meta-primary {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--cream);
+      line-height: 1.3;
+    }
+
+    .voucher-meta-exp {
+      font-size: 0.84rem;
+      color: var(--cream-muted);
+      line-height: 1.3;
+    }
+
+    .voucher-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .voucher-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      min-height: 48px;
+      padding: 12px 22px;
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 0.98rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform 0.12s ease, background-color 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .voucher-btn:active {
+      transform: translateY(1px);
+    }
+
+    .voucher-btn-primary {
+      background: var(--orange);
+      color: #0d1930;
+      border: 1px solid transparent;
+      box-shadow: 0 8px 22px rgba(255, 122, 26, 0.28);
+    }
+
+    .voucher-btn-primary:hover {
+      background: #ff8c38;
+      color: #0d1930;
+    }
+
+    .voucher-btn-secondary {
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--cream);
+      border: 1px solid rgba(159, 176, 204, 0.3);
+    }
+
+    .voucher-btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.11);
+      border-color: rgba(250, 243, 224, 0.45);
+      color: var(--cream);
+    }
+
+    .voucher-btn-secondary.is-copied {
+      background: rgba(52, 211, 123, 0.16);
+      border-color: rgba(52, 211, 123, 0.55);
+      color: #7ee9ad;
+    }
+
+    .voucher-fallback {
+      padding: 20px 22px;
+      border-radius: 16px;
+      background: rgba(7, 14, 29, 0.65);
+      border: 1px solid rgba(159, 176, 204, 0.22);
+    }
+
+    .voucher-fallback p {
+      margin: 0 0 18px;
+      color: var(--cream-soft);
+      line-height: 1.55;
+      font-size: 0.96rem;
+    }
+
+    .voucher-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px 20px;
+      flex-wrap: wrap;
+      margin-top: 24px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(159, 176, 204, 0.14);
+    }
+
+    .voucher-manual {
+      margin: 0;
+      font-size: 0.85rem;
+      line-height: 1.5;
+      color: var(--cream-muted);
+    }
+
+    .voucher-domain {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--orange);
+      text-decoration: none;
+      letter-spacing: 0.01em;
+    }
+
+    .voucher-domain:hover {
+      text-decoration: underline;
+    }
+
+    .explore-section {
+      margin-top: 28px;
+    }
+
+    .explore-heading {
+      margin: 0 0 14px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--cream-muted);
+    }
+
+    .explore-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .explore-card {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      padding: 18px 20px;
+      border-radius: 14px;
+      background: var(--navy-elevated);
+      border: 1px solid var(--navy-border);
+      text-decoration: none;
+      transition: border-color 0.16s ease, transform 0.14s ease, background-color 0.16s ease;
+    }
+
+    .explore-card:hover {
+      border-color: rgba(255, 122, 26, 0.55);
+      background: var(--navy-card);
+      transform: translateY(-1px);
+    }
+
+    .explore-card-title {
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: var(--cream);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .explore-card-arrow {
+      color: var(--orange);
+      font-weight: 700;
+    }
+
+    .explore-card-desc {
+      font-size: 0.86rem;
+      line-height: 1.45;
+      color: var(--cream-muted);
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    @media (max-width: 720px) {
+      .code-box {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      .code-box-right {
+        padding-left: 0;
+        padding-top: 16px;
+        border-left: none;
+        border-top: 1px solid rgba(159, 176, 204, 0.18);
+      }
+
+      .voucher-actions {
+        flex-direction: column;
+      }
+
+      .voucher-btn {
+        width: 100%;
+      }
+
+      .explore-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .voucher-card {
+        padding: 22px 18px;
+        border-radius: 20px;
+      }
+
+      .voucher-icon {
+        width: 44px;
+        height: 44px;
+        border-radius: 11px;
+      }
+
+      .code-value {
+        letter-spacing: 0.09em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="wordmark" id="nav-home" href="/" aria-label="Meshngr"><img src="/favicon.svg" width="26" height="26" alt="" aria-hidden="true" />meshngr</a>
+    <div class="header-right">
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a id="nav-demo" href="/demo/">Demo</a>
+        <a id="nav-start" href="/getting-started/">Getting started</a>
+        <a id="nav-support" href="/support/">Support</a>
+        <a id="nav-privacy" href="/privacy/">Privacy</a>
+      </nav>
+      <div class="lang-switch" role="navigation" aria-label="Language">
+        <a class="lang-pill" data-lang-link="en" href="/gift/" lang="en">EN</a>
+        <a class="lang-pill" data-lang-link="da" href="/dk/gift/" lang="da">DA</a>
+        <a class="lang-pill" data-lang-link="de" href="/de/gift/" lang="de">DE</a>
+      </div>
+      <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav-panel" aria-label="Menu">☰</button>
+    </div>
+  </div>
+  <nav id="mobile-nav-panel" class="mobile-nav" aria-label="Mobile navigation">
+    <a id="mnav-demo" href="/demo/">Demo</a>
+    <a id="mnav-start" href="/getting-started/">Getting started</a>
+    <a id="mnav-support" href="/support/">Support</a>
+    <a id="mnav-privacy" href="/privacy/">Privacy</a>
+  </nav>
+</header>
+
+<main class="gift-page">
+  <div class="container">
+    <div class="gift-shell">
+      <section class="voucher-card" aria-labelledby="voucher-headline">
+        <div class="voucher-bg-art" aria-hidden="true">
+          <div class="voucher-glow"></div>
+          <svg class="voucher-arcs" viewBox="0 0 420 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="290" cy="145" r="56" stroke="#FAF3E0" stroke-opacity="0.16" stroke-width="1.25" />
+            <circle cx="290" cy="145" r="112" stroke="#FAF3E0" stroke-opacity="0.13" stroke-width="1.25" />
+            <circle cx="290" cy="145" r="168" stroke="#FAF3E0" stroke-opacity="0.1" stroke-width="1.25" />
+            <circle cx="290" cy="145" r="224" stroke="#FAF3E0" stroke-opacity="0.07" stroke-width="1.25" />
+          </svg>
+        </div>
+
+        <div class="voucher-content">
+          <div class="voucher-top">
+            <div class="voucher-brand">
+              <img class="voucher-icon" src="/assets/icons/meshngr-app-icon.svg" width="52" height="52" alt="Meshngr app icon" />
+              <div>
+                <div class="voucher-brand-name">Meshngr</div>
+                <div class="voucher-brand-sub" id="voucher-brand-sub">Off-grid messaging for MeshCore · iOS v1.0</div>
+              </div>
+            </div>
+            <div class="voucher-badge">
+              <span class="voucher-badge-dot" aria-hidden="true"></span>
+              <span id="voucher-badge-text">APP STORE GIFT</span>
+            </div>
+          </div>
+
+          <h1 class="voucher-headline" id="voucher-headline">You've been gifted Meshngr!</h1>
+          <p class="voucher-subtitle" id="voucher-subtitle">Someone sent you a free copy of Meshngr for iPhone. Redeem your voucher below to download off-grid messaging and offline maps for MeshCore radios.</p>
+
+          <!-- Valid code view -->
+          <div id="voucher-valid" hidden>
+            <div class="code-box">
+              <div class="code-box-left">
+                <div class="code-label" id="code-label">APP STORE PROMO CODE</div>
+                <div class="code-value" id="code-value"></div>
+              </div>
+              <div class="code-box-right">
+                <span class="free-pill" id="free-pill">100% FREE APP</span>
+                <div class="voucher-meta-primary" id="meta-primary">One-time App Store voucher</div>
+                <div class="voucher-meta-exp" id="meta-exp" hidden></div>
+              </div>
+            </div>
+
+            <div class="voucher-actions">
+              <a class="voucher-btn voucher-btn-primary" id="redeem-btn" href="https://apps.apple.com/app/meshngr/id6846440189" target="_blank" rel="noopener noreferrer">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
+                <span id="redeem-btn-label">Redeem in App Store</span>
+              </a>
+              <button type="button" class="voucher-btn voucher-btn-secondary" id="copy-btn">
+                <svg id="copy-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                <span id="copy-btn-label">Copy code</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Missing / invalid code fallback view -->
+          <div class="voucher-fallback" id="voucher-fallback">
+            <p id="fallback-text">No App Store promo code was included in this link. Ask the sender for your personal voucher link, or download Meshngr directly on the App Store.</p>
+            <div class="voucher-actions" style="margin-top:0;">
+              <a class="voucher-btn voucher-btn-primary" id="fallback-download-btn" href="https://apps.apple.com/app/meshngr/id6846440189" target="_blank" rel="noopener noreferrer">Download Meshngr on the App Store</a>
+              <a class="voucher-btn voucher-btn-secondary" id="fallback-demo-btn" href="/demo/">Try the live demo</a>
+            </div>
+          </div>
+
+          <div class="voucher-foot">
+            <p class="voucher-manual" id="voucher-manual" hidden>Redeem on iPhone: App Store › Profile icon › Redeem Gift Card or Code › Enter Code Manually</p>
+            <a class="voucher-domain" id="voucher-domain" href="/">meshngr.com</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="explore-section" aria-labelledby="explore-heading">
+        <h2 class="explore-heading" id="explore-heading">Explore Meshngr</h2>
+        <div class="explore-grid">
+          <a class="explore-card" id="explore-home" href="/">
+            <span class="explore-card-title"><span id="explore-home-title">Overview</span><span class="explore-card-arrow" aria-hidden="true">→</span></span>
+            <span class="explore-card-desc" id="explore-home-desc">See how Meshngr works over pocket LoRa radios with offline maps.</span>
+          </a>
+          <a class="explore-card" id="explore-demo" href="/demo/">
+            <span class="explore-card-title"><span id="explore-demo-title">Live Demo</span><span class="explore-card-arrow" aria-hidden="true">→</span></span>
+            <span class="explore-card-desc" id="explore-demo-desc">Tap through an interactive preview of Meshngr right in your browser.</span>
+          </a>
+          <a class="explore-card" id="explore-start" href="/getting-started/">
+            <span class="explore-card-title"><span id="explore-start-title">Getting Started</span><span class="explore-card-arrow" aria-hidden="true">→</span></span>
+            <span class="explore-card-desc" id="explore-start-desc">Pick a MeshCore Companion radio and pair it with your iPhone in minutes.</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a class="wordmark" id="footer-home" href="/"><img src="/favicon.svg" width="24" height="24" alt="" aria-hidden="true" />meshngr</a>
+        <p id="footer-tagline" style="margin-top:10px;color:#9FB0CC;">Private messaging and offline maps over pocket LoRa radios — for friends and neighbours.</p>
+        <p style="margin-top:10px;"><a href="mailto:support@meshngr.com">support@meshngr.com</a></p>
+      </div>
+      <div class="footer-col">
+        <h4>Meshngr</h4>
+        <ul>
+          <li><a id="footer-demo" href="/demo/">Demo</a></li>
+          <li><a id="footer-start" href="/getting-started/">Getting started</a></li>
+          <li><a id="footer-support" href="/support/">Support</a></li>
+          <li><a id="footer-privacy" href="/privacy/">Privacy policy</a></li>
+          <li><a href="https://github.com/Mbo7682/meshngr-web" target="_blank" rel="noopener">GitHub</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 id="footer-resources-heading">MeshCore resources</h4>
+        <ul>
+          <li><a href="https://meshcore.co.uk/" target="_blank" rel="noopener">MeshCore project site</a></li>
+          <li><a href="https://flasher.meshcore.co.uk/" target="_blank" rel="noopener">MeshCore web flasher</a></li>
+          <li><a href="https://github.com/meshcore-dev/MeshCore" target="_blank" rel="noopener">MeshCore GitHub</a></li>
+          <li><a href="https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md" target="_blank" rel="noopener">MeshCore FAQ &amp; docs</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 id="footer-lang-heading">Language</h4>
+        <ul>
+          <li><a data-lang-link="en" href="/gift/" lang="en">English</a></li>
+          <li><a data-lang-link="da" href="/dk/gift/" lang="da">Dansk</a></li>
+          <li><a data-lang-link="de" href="/de/gift/" lang="de">Deutsch</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© Meshngr</span>
+      <span id="footer-disclaimer">Meshngr is an independent app and isn't affiliated with the MeshCore project. MeshCore is open source by its community.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/site.js?v=20261221b" defer></script>
+<script>
+(function () {
+  var APP_STORE_URL = "https://apps.apple.com/app/meshngr/id6846440189";
+
+  var COPY = {
+    en: {
+      locale: "en-US",
+      pageTitle: "You've been gifted Meshngr for iPhone",
+      brandSub: "Off-grid messaging for MeshCore · iOS v1.0",
+      badgeDefault: "APP STORE GIFT",
+      badgeTester: "FOUNDING TESTER GIFT",
+      headlineWithName: function (name) { return "Thank you, " + name + "!"; },
+      headlineGeneric: "You've been gifted Meshngr!",
+      subtitleDefault: "Someone sent you a free copy of Meshngr for iPhone. Redeem your voucher below to download off-grid messaging and offline maps for MeshCore radios.",
+      subtitleTester: "Thanks for helping test Meshngr and get v1.0 across the finish line. Enjoy your free copy of Meshngr on the iPhone App Store — on the house.",
+      codeLabel: "APP STORE PROMO CODE",
+      freePill: "100% FREE APP",
+      metaPrimary: "One-time App Store voucher",
+      validThrough: function (dateStr) { return "Valid through " + dateStr; },
+      redeemBtn: "Redeem in App Store",
+      copyBtn: "Copy code",
+      copiedBtn: "Copied!",
+      manual: "Redeem on iPhone: App Store › Profile icon › Redeem Gift Card or Code › Enter Code Manually",
+      fallbackText: "No App Store promo code was included in this link. Ask the sender for your personal voucher link, or download Meshngr directly on the App Store.",
+      fallbackDownload: "Download Meshngr on the App Store",
+      fallbackDemo: "Try the live demo",
+      exploreHeading: "Explore Meshngr",
+      exploreHomeTitle: "Overview",
+      exploreHomeDesc: "See how Meshngr works over pocket LoRa radios with offline maps.",
+      exploreDemoTitle: "Live Demo",
+      exploreDemoDesc: "Tap through an interactive preview of Meshngr right in your browser.",
+      exploreStartTitle: "Getting Started",
+      exploreStartDesc: "Pick a MeshCore Companion radio and pair it with your iPhone in minutes.",
+      navDemo: "Demo",
+      navStart: "Getting started",
+      navSupport: "Support",
+      navPrivacy: "Privacy",
+      footerPrivacy: "Privacy policy",
+      footerTagline: "Private messaging and offline maps over pocket LoRa radios — for friends and neighbours.",
+      footerResources: "MeshCore resources",
+      footerLang: "Language",
+      footerDisclaimer: "Meshngr is an independent app and isn't affiliated with the MeshCore project. MeshCore is open source by its community.",
+      routes: {
+        home: "/",
+        demo: "/demo/",
+        start: "/getting-started/",
+        support: "/support/",
+        privacy: "/privacy/"
+      }
+    },
+    da: {
+      locale: "da-DK",
+      pageTitle: "Meshngr-gave · Gratis til iPhone",
+      brandSub: "Off-grid beskeder til MeshCore · iOS v1.0",
+      badgeDefault: "APP STORE-GAVE",
+      badgeTester: "TESTER-GAVE",
+      headlineWithName: function (name) { return "Tak, " + name + "!"; },
+      headlineGeneric: "Du har fået Meshngr i gave!",
+      subtitleDefault: "Nogen har sendt dig en gratis udgave af Meshngr til iPhone. Indløs din kode herunder for at hente off-grid beskeder og offlinekort til MeshCore-radioer.",
+      subtitleTester: "Tak fordi du hjalp med at teste Meshngr og få v1.0 over målstregen. Nyd din gratis udgave af Meshngr i App Store på iPhone — på vores regning.",
+      codeLabel: "APP STORE-KAMPAGNEKODE",
+      freePill: "100% GRATIS APP",
+      metaPrimary: "Engangs-voucher til App Store",
+      validThrough: function (dateStr) { return "Gyldig til " + dateStr; },
+      redeemBtn: "Indløs i App Store",
+      copyBtn: "Kopiér kode",
+      copiedBtn: "Kopieret!",
+      manual: "Indløs på iPhone: App Store › Profilikon › Indløs gavekort eller kode › Indtast kode manuelt",
+      fallbackText: "Der var ingen App Store-kampagnekode i dette link. Bed afsenderen om dit personlige voucher-link, eller hent Meshngr direkte i App Store.",
+      fallbackDownload: "Hent Meshngr i App Store",
+      fallbackDemo: "Prøv live-demoen",
+      exploreHeading: "Udforsk Meshngr",
+      exploreHomeTitle: "Overblik",
+      exploreHomeDesc: "Se hvordan Meshngr fungerer over små LoRa-radioer med offlinekort.",
+      exploreDemoTitle: "Live-demo",
+      exploreDemoDesc: "Prøv en interaktiv forhåndsvisning af Meshngr direkte i browseren.",
+      exploreStartTitle: "Kom i gang",
+      exploreStartDesc: "Vælg en MeshCore Companion-radio og par den med din iPhone på få minutter.",
+      navDemo: "Demo",
+      navStart: "Kom i gang",
+      navSupport: "Support",
+      navPrivacy: "Privatliv",
+      footerPrivacy: "Privatlivspolitik",
+      footerTagline: "Private beskeder og offlinekort over små LoRa-radioer — til venner og naboer.",
+      footerResources: "MeshCore-ressourcer",
+      footerLang: "Sprog",
+      footerDisclaimer: "Meshngr er en uafhængig app og er ikke tilknyttet MeshCore-projektet. MeshCore er open source fra fællesskabet.",
+      routes: {
+        home: "/dk/",
+        demo: "/demo/?lang=da",
+        start: "/dk/kom-i-gang/",
+        support: "/dk/support/",
+        privacy: "/dk/privatliv/"
+      }
+    },
+    de: {
+      locale: "de-DE",
+      pageTitle: "Meshngr-Geschenk · Kostenlos für iPhone",
+      brandSub: "Off-Grid-Nachrichten für MeshCore · iOS v1.0",
+      badgeDefault: "APP-STORE-GESCHENK",
+      badgeTester: "TESTER-GESCHENK",
+      headlineWithName: function (name) { return "Danke, " + name + "!"; },
+      headlineGeneric: "Dir wurde Meshngr geschenkt!",
+      subtitleDefault: "Jemand hat dir eine kostenlose Ausgabe von Meshngr für das iPhone geschenkt. Löse deinen Code unten ein, um Off-Grid-Nachrichten und Offline-Karten für MeshCore-Funkgeräte zu laden.",
+      subtitleTester: "Danke, dass du geholfen hast, Meshngr zu testen und v1.0 über die Ziellinie zu bringen. Viel Spaß mit deiner kostenlosen Ausgabe von Meshngr im iPhone App Store — aufs Haus.",
+      codeLabel: "APP-STORE-AKTIONSCODE",
+      freePill: "100% KOSTENLOSE APP",
+      metaPrimary: "Einmaliger App-Store-Gutschein",
+      validThrough: function (dateStr) { return "Gültig bis " + dateStr; },
+      redeemBtn: "Im App Store einlösen",
+      copyBtn: "Code kopieren",
+      copiedBtn: "Kopiert!",
+      manual: "Auf dem iPhone einlösen: App Store › Profilsymbol › Geschenkkarte oder Code einlösen › Code manuell eingeben",
+      fallbackText: "In diesem Link war kein App-Store-Aktionscode enthalten. Bitte den Absender um deinen persönlichen Gutschein-Link oder lade Meshngr direkt im App Store.",
+      fallbackDownload: "Meshngr im App Store laden",
+      fallbackDemo: "Live-Demo ausprobieren",
+      exploreHeading: "Meshngr entdecken",
+      exploreHomeTitle: "Überblick",
+      exploreHomeDesc: "Erfahre, wie Meshngr über kleine LoRa-Funkgeräte mit Offline-Karten funktioniert.",
+      exploreDemoTitle: "Live-Demo",
+      exploreDemoDesc: "Probiere eine interaktive Vorschau von Meshngr direkt im Browser aus.",
+      exploreStartTitle: "Erste Schritte",
+      exploreStartDesc: "Wähle ein MeshCore-Companion-Funkgerät und kopple es in Minuten mit deinem iPhone.",
+      navDemo: "Demo",
+      navStart: "Erste Schritte",
+      navSupport: "Support",
+      navPrivacy: "Datenschutz",
+      footerPrivacy: "Datenschutzerklärung",
+      footerTagline: "Private Nachrichten und Offline-Karten über kompakte LoRa-Funkgeräte — für Freunde und Nachbarn.",
+      footerResources: "MeshCore-Ressourcen",
+      footerLang: "Sprache",
+      footerDisclaimer: "Meshngr ist eine unabhängige App und nicht mit dem MeshCore-Projekt verbunden. MeshCore ist Open Source aus der Community.",
+      routes: {
+        home: "/de/",
+        demo: "/demo/?lang=de",
+        start: "/de/erste-schritte/",
+        support: "/de/support/",
+        privacy: "/de/datenschutz/"
+      }
+    }
+  };
+
+  function byId(id) {
+    return document.getElementById(id);
+  }
+
+  function setText(id, value) {
+    var el = byId(id);
+    if (el) el.textContent = value;
+  }
+
+  function setHref(id, href) {
+    var el = byId(id);
+    if (el) el.setAttribute("href", href);
+  }
+
+  function parseLang(raw) {
+    var v = (raw || "").trim().toLowerCase();
+    if (v === "da" || v === "dk") return "da";
+    if (v === "de") return "de";
+    return "en";
+  }
+
+  function sanitizeCode(raw) {
+    if (!raw) return "";
+    var cleaned = raw.replace(/\s+/g, "").replace(/[^A-Za-z0-9]/g, "").toUpperCase().slice(0, 32);
+    return cleaned.length >= 4 ? cleaned : "";
+  }
+
+  function sanitizeName(raw) {
+    if (!raw) return "";
+    return raw.replace(/\s+/g, " ").trim().slice(0, 60);
+  }
+
+  function formatExpiry(raw, locale) {
+    if (!raw) return "";
+    var trimmed = raw.trim();
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(trimmed)) return "";
+    var parts = trimmed.split("-").map(Number);
+    var dt = new Date(Date.UTC(parts[0], parts[1] - 1, parts[2]));
+    if (
+      dt.getUTCFullYear() !== parts[0] ||
+      dt.getUTCMonth() !== parts[1] - 1 ||
+      dt.getUTCDate() !== parts[2]
+    ) {
+      return "";
+    }
+    try {
+      return new Intl.DateTimeFormat(locale, {
+        year: "numeric",
+        month: "short",
+        day: "numeric",
+        timeZone: "UTC"
+      }).format(dt);
+    } catch (_) {
+      return trimmed;
+    }
+  }
+
+  var params = new URLSearchParams(window.location.search);
+  var DEFAULT_LANG = "da";
+  var GIFT_PATHS = { en: "/gift/", da: "/dk/gift/", de: "/de/gift/" };
+  var lang = parseLang(params.get("lang") || DEFAULT_LANG);
+  var t = COPY[lang];
+
+  var code = sanitizeCode(params.get("code"));
+  var toName = sanitizeName(params.get("to"));
+  var isTester = (params.get("type") || "").trim().toLowerCase() === "tester";
+  var expFormatted = formatExpiry(params.get("exp"), t.locale);
+
+  document.documentElement.lang = lang;
+  document.title = t.pageTitle;
+
+  setText("voucher-brand-sub", t.brandSub);
+  setText("voucher-badge-text", isTester ? t.badgeTester : t.badgeDefault);
+  setText("voucher-headline", toName ? t.headlineWithName(toName) : t.headlineGeneric);
+  setText("voucher-subtitle", isTester ? t.subtitleTester : t.subtitleDefault);
+
+  // Navigation & Footer localization
+  setHref("nav-home", t.routes.home);
+  setHref("nav-demo", t.routes.demo);
+  setText("nav-demo", t.navDemo);
+  setHref("nav-start", t.routes.start);
+  setText("nav-start", t.navStart);
+  setHref("nav-support", t.routes.support);
+  setText("nav-support", t.navSupport);
+  setHref("nav-privacy", t.routes.privacy);
+  setText("nav-privacy", t.navPrivacy);
+
+  setHref("mnav-demo", t.routes.demo);
+  setText("mnav-demo", t.navDemo);
+  setHref("mnav-start", t.routes.start);
+  setText("mnav-start", t.navStart);
+  setHref("mnav-support", t.routes.support);
+  setText("mnav-support", t.navSupport);
+  setHref("mnav-privacy", t.routes.privacy);
+  setText("mnav-privacy", t.navPrivacy);
+
+  setHref("voucher-domain", t.routes.home);
+  setHref("footer-home", t.routes.home);
+  setHref("footer-demo", t.routes.demo);
+  setText("footer-demo", t.navDemo);
+  setHref("footer-start", t.routes.start);
+  setText("footer-start", t.navStart);
+  setHref("footer-support", t.routes.support);
+  setText("footer-support", t.navSupport);
+  setHref("footer-privacy", t.routes.privacy);
+  setText("footer-privacy", t.footerPrivacy);
+  setText("footer-tagline", t.footerTagline);
+  setText("footer-resources-heading", t.footerResources);
+  setText("footer-lang-heading", t.footerLang);
+  setText("footer-disclaimer", t.footerDisclaimer);
+
+  // Explore cards
+  setText("explore-heading", t.exploreHeading);
+  setHref("explore-home", t.routes.home);
+  setText("explore-home-title", t.exploreHomeTitle);
+  setText("explore-home-desc", t.exploreHomeDesc);
+  setHref("explore-demo", t.routes.demo);
+  setText("explore-demo-title", t.exploreDemoTitle);
+  setText("explore-demo-desc", t.exploreDemoDesc);
+  setHref("explore-start", t.routes.start);
+  setText("explore-start-title", t.exploreStartTitle);
+  setText("explore-start-desc", t.exploreStartDesc);
+
+  // Language switcher links preserving code, to, exp, type
+  document.querySelectorAll("[data-lang-link]").forEach(function (link) {
+    var targetLang = link.getAttribute("data-lang-link");
+    var nextParams = new URLSearchParams();
+    if (code) nextParams.set("code", code);
+    if (toName) nextParams.set("to", toName);
+    if (isTester) nextParams.set("type", "tester");
+    var rawExp = (params.get("exp") || "").trim();
+    if (/^\d{4}-\d{2}-\d{2}$/.test(rawExp)) nextParams.set("exp", rawExp);
+    var targetPath = GIFT_PATHS[targetLang] || "/gift/";
+    var qs = nextParams.toString();
+    link.setAttribute("href", qs ? targetPath + "?" + qs : targetPath);
+    if (targetLang === lang) {
+      link.classList.add("is-active");
+      link.setAttribute("aria-current", "page");
+    }
+  });
+
+  var validEl = byId("voucher-valid");
+  var fallbackEl = byId("voucher-fallback");
+  var manualEl = byId("voucher-manual");
+
+  if (code) {
+    validEl.hidden = false;
+    fallbackEl.hidden = true;
+    manualEl.hidden = false;
+
+    setText("code-label", t.codeLabel);
+    setText("code-value", code);
+    setText("free-pill", t.freePill);
+    setText("meta-primary", t.metaPrimary);
+    setText("redeem-btn-label", t.redeemBtn);
+    setText("copy-btn-label", t.copyBtn);
+    setText("voucher-manual", t.manual);
+
+    var expEl = byId("meta-exp");
+    if (expFormatted && expEl) {
+      expEl.textContent = t.validThrough(expFormatted);
+      expEl.hidden = false;
+    }
+
+    var redeemUrl = "https://apps.apple.com/redeem?code=" + encodeURIComponent(code);
+    setHref("redeem-btn", redeemUrl);
+
+    var copyBtn = byId("copy-btn");
+    var copyTimer = null;
+
+    function showCopied() {
+      copyBtn.classList.add("is-copied");
+      setText("copy-btn-label", t.copiedBtn);
+      if (copyTimer) clearTimeout(copyTimer);
+      copyTimer = setTimeout(function () {
+        copyBtn.classList.remove("is-copied");
+        setText("copy-btn-label", t.copyBtn);
+      }, 2400);
+    }
+
+    function fallbackCopy(text) {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        showCopied();
+      } catch (_) {
+        // Ignore if blocked
+      }
+      document.body.removeChild(ta);
+    }
+
+    copyBtn.addEventListener("click", function () {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(code).then(showCopied, function () {
+          fallbackCopy(code);
+        });
+      } else {
+        fallbackCopy(code);
+      }
+    });
+  } else {
+    validEl.hidden = true;
+    fallbackEl.hidden = false;
+    manualEl.hidden = true;
+    setText("fallback-text", t.fallbackText);
+    setText("fallback-download-btn", t.fallbackDownload);
+    setHref("fallback-download-btn", APP_STORE_URL);
+    setText("fallback-demo-btn", t.fallbackDemo);
+    setHref("fallback-demo-btn", t.routes.demo);
+  }
+})();
+</script>
+</body>
+</html>
