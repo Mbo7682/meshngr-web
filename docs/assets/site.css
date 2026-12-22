@@ -1246,3 +1246,12 @@ details.faq-item p {
     padding: 20px 18px;
   }
 }
+
+/* Public roadmap: reuses the support board card/rows, static (non-link) rows. */
+.roadmap-group-title { margin: 24px 0 10px; font-size: 17px; }
+.roadmap-group-title:first-child { margin-top: 16px; }
+.roadmap-row { cursor: default; }
+.roadmap-title::after { content: none !important; }
+.roadmap-item--done .support-board-kind { color: var(--cream-muted); }
+.roadmap-item--done .roadmap-title { color: var(--cream-muted); }
+.roadmap-updated { margin: 12px 0 0; font-size: 13px; color: var(--cream-muted); }

@@ -242,3 +242,81 @@
       setBoardMessage(copy.error, 'error');
     });
 })();
+
+// Public roadmap: reads /assets/roadmap.json, synced by a GitHub Action from the
+// app backlog (public-safe fields only). No GitHub API calls from the browser.
+(function () {
+  var board = document.querySelector('[data-roadmap-board]');
+  if (!board) return;
+  var docLang = document.documentElement.lang;
+  var lang = docLang === 'da' || docLang === 'de' ? docLang : 'en';
+  var copy = {
+    en: { loading: 'Loading roadmap…', empty: 'Nothing on the roadmap right now.', error: 'Could not load the roadmap right now.',
+      epics: 'Platforms & major initiatives', planned: 'Planned features', shipped: 'Recently shipped',
+      Epic: 'Platform', Feature: 'Feature', Bug: 'Fix', Task: 'Task', done: 'Shipped', updated: 'Updated' },
+    da: { loading: 'Henter køreplan…', empty: 'Der er intet på køreplanen lige nu.', error: 'Køreplanen kunne ikke hentes lige nu.',
+      epics: 'Platforme og større tiltag', planned: 'Planlagte funktioner', shipped: 'For nylig udgivet',
+      Epic: 'Platform', Feature: 'Funktion', Bug: 'Rettelse', Task: 'Opgave', done: 'Udgivet', updated: 'Opdateret' },
+    de: { loading: 'Roadmap wird geladen…', empty: 'Derzeit steht nichts auf der Roadmap.', error: 'Die Roadmap konnte gerade nicht geladen werden.',
+      epics: 'Plattformen & größere Vorhaben', planned: 'Geplante Funktionen', shipped: 'Kürzlich veröffentlicht',
+      Epic: 'Plattform', Feature: 'Funktion', Bug: 'Fehlerbehebung', Task: 'Aufgabe', done: 'Fertig', updated: 'Aktualisiert' }
+  }[lang];
+
+  function msg(text, state) {
+    board.innerHTML = '';
+    var p = document.createElement('p');
+    p.className = 'support-board-status support-board-status--' + state;
+    p.textContent = text;
+    board.appendChild(p);
+  }
+
+  function group(heading, items, kindFor) {
+    if (!items.length) return;
+    var h = document.createElement('h3');
+    h.className = 'roadmap-group-title';
+    h.textContent = heading;
+    board.appendChild(h);
+    var list = document.createElement('ul');
+    list.className = 'support-board-list';
+    items.forEach(function (item) {
+      var li = document.createElement('li');
+      li.className = 'support-board-item roadmap-item' + (item.state === 'closed' ? ' roadmap-item--done' : '');
+      var row = document.createElement('div');
+      row.className = 'support-board-row roadmap-row';
+      var badge = document.createElement('span');
+      badge.className = 'support-board-kind';
+      badge.textContent = kindFor(item);
+      var title = document.createElement('span');
+      title.className = 'support-board-title roadmap-title';
+      title.textContent = item.title;
+      row.appendChild(badge);
+      row.appendChild(title);
+      li.appendChild(row);
+      list.appendChild(li);
+    });
+    board.appendChild(list);
+  }
+
+  msg(copy.loading, 'loading');
+  fetch('/assets/roadmap.json', { cache: 'no-cache' })
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function (data) {
+      var items = (data && data.items) || [];
+      if (!items.length) { msg(copy.empty, 'empty'); return; }
+      var kind = function (i) { return copy[i.type] || copy.Feature; };
+      board.innerHTML = '';
+      group(copy.epics, items.filter(function (i) { return i.type === 'Epic' && i.state === 'open'; }), kind);
+      group(copy.planned, items.filter(function (i) { return i.type !== 'Epic' && i.state === 'open'; }), kind);
+      group(copy.shipped, items.filter(function (i) { return i.state === 'closed'; }), function () { return copy.done; });
+      if (data.updated_at) {
+        var d = new Date(data.updated_at);
+        if (!isNaN(d)) {
+          var p = document.createElement('p');
+          p.className = 'roadmap-updated';
+          p.textContent = copy.updated + ' ' + d.toLocaleDateString(lang === 'da' ? 'da-DK' : lang === 'de' ? 'de-DE' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+          board.appendChild(p);
+        }
+      }
+    })
+    .catch(function () { msg(copy.error, 'error'); });
+})();
