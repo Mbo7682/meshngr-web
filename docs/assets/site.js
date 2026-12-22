@@ -95,8 +95,8 @@
   }, 1500);
 })();
 
-// Public support board: open bug + feature issues from meshngr/meshngr-web only.
-// Never fetch the private meshngr-app repo. Optional ?demo=1 uses local sample data.
+// Public support board: open accepted bugs + feature requests, exported as public-safe
+// JSON (id, title, kind) from the app repo by a GitHub Action. Optional ?demo=1 uses sample data.
 (function () {
   var board = document.querySelector('[data-support-board]');
   if (!board) return;
@@ -136,51 +136,31 @@
     board.appendChild(p);
   }
 
-  function labelNames(issue) {
-    return (issue.labels || []).map(function (label) {
-      return typeof label === 'string' ? label : label.name;
-    });
-  }
-
-  function issueKind(issue) {
-    var names = labelNames(issue);
-    if (names.indexOf('bug') !== -1) return 'bug';
-    if (names.indexOf('feature') !== -1) return 'feature';
-    return null;
-  }
-
-  function renderIssues(issues) {
-    var filtered = issues.filter(function (issue) {
-      return !issue.pull_request && issue.state === 'open' && issueKind(issue);
+  function renderIssues(items) {
+    var filtered = (items || []).filter(function (item) {
+      return item && (item.kind === 'bug' || item.kind === 'feature') && item.title;
     });
     if (!filtered.length) {
       setBoardMessage(copy.empty, 'empty');
       return;
     }
-    filtered.sort(function (a, b) {
-      return String(b.updated_at || '').localeCompare(String(a.updated_at || ''));
-    });
     board.innerHTML = '';
     var list = document.createElement('ul');
     list.className = 'support-board-list';
-    filtered.forEach(function (issue) {
-      var kind = issueKind(issue);
+    filtered.forEach(function (item) {
       var li = document.createElement('li');
-      li.className = 'support-board-item support-board-item--' + kind;
-      var link = document.createElement('a');
-      link.className = 'support-board-row';
-      link.href = issue.html_url;
-      link.target = '_blank';
-      link.rel = 'noopener';
+      li.className = 'support-board-item support-board-item--' + item.kind;
+      var row = document.createElement('div');
+      row.className = 'support-board-row';
       var badge = document.createElement('span');
       badge.className = 'support-board-kind';
-      badge.textContent = copy[kind];
+      badge.textContent = copy[item.kind];
       var title = document.createElement('span');
       title.className = 'support-board-title';
-      title.textContent = issue.title;
-      link.appendChild(badge);
-      link.appendChild(title);
-      li.appendChild(link);
+      title.textContent = item.title;
+      row.appendChild(badge);
+      row.appendChild(title);
+      li.appendChild(row);
       list.appendChild(li);
     });
     board.appendChild(list);
@@ -194,49 +174,19 @@
 
   if (demo) {
     renderIssues([
-      {
-        title: 'Sample bug: map pin stays after disconnect',
-        html_url: 'https://github.com/meshngr/meshngr-web/issues',
-        state: 'open',
-        updated_at: '2026-12-16T12:00:00Z',
-        labels: [{ name: 'bug' }],
-      },
-      {
-        title: 'Sample feature: export chat as text',
-        html_url: 'https://github.com/meshngr/meshngr-web/issues',
-        state: 'open',
-        updated_at: '2026-12-15T12:00:00Z',
-        labels: [{ name: 'feature' }],
-      },
+      { id: 2, title: 'Sample bug: map pin stays after disconnect', kind: 'bug' },
+      { id: 1, title: 'Sample feature: export chat as text', kind: 'feature' },
     ]);
     return;
   }
 
-  var base =
-    'https://api.github.com/repos/meshngr/meshngr-web/issues?state=open&per_page=100&labels=';
-
-  Promise.all([
-    fetch(base + 'bug').then(function (res) {
-      if (!res.ok) throw new Error('github ' + res.status);
+  fetch('/assets/support-board.json', { cache: 'no-cache' })
+    .then(function (res) {
+      if (!res.ok) throw new Error('support-board ' + res.status);
       return res.json();
-    }),
-    fetch(base + 'feature').then(function (res) {
-      if (!res.ok) throw new Error('github ' + res.status);
-      return res.json();
-    }),
-  ])
-    .then(function (parts) {
-      var byNumber = {};
-      parts.forEach(function (batch) {
-        (batch || []).forEach(function (issue) {
-          byNumber[issue.number] = issue;
-        });
-      });
-      renderIssues(
-        Object.keys(byNumber).map(function (key) {
-          return byNumber[key];
-        }),
-      );
+    })
+    .then(function (data) {
+      renderIssues((data && data.items) || []);
     })
     .catch(function () {
       setBoardMessage(copy.error, 'error');
