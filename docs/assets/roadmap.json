@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T21:59:46Z",
+  "updated_at": "2026-12-23T14:42:46Z",
   "items": [
     {
       "id": 25,
@@ -84,6 +84,17 @@
     {
       "id": 24,
       "title": "Flash radio firmware from Meshtastic to MeshCore",
+      "type": "Feature",
+      "state": "open",
+      "labels": [
+        "feature",
+        "backlog"
+      ],
+      "milestone": null
+    },
+    {
+      "id": 28,
+      "title": "Support Meshtastic radios",
       "type": "Feature",
       "state": "open",
       "labels": [
