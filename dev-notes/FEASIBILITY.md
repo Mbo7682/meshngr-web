@@ -148,7 +148,7 @@ export class RnBleConnection extends Connection {
 ```
 
 ## 8. Protocol spike plan (milestone 1)
-0. Hardware prep: flash one radio (e.g. a Heltec V3 or RAK) with stock **Companion BLE** firmware via flasher.meshcore.co.uk. Keep a second Companion radio (or the MeshCore app on another phone) as the peer. Note the PIN (123456, or the one on screen).
+0. Hardware prep: flash one radio (e.g. a Heltec V3 or RAK) with stock **Companion BLE** firmware via flasher.meshcore.io. Keep a second Companion radio (or the MeshCore app on another phone) as the peer. Note the PIN (123456, or the one on screen).
 1. `npx create-expo-app family-mesh -t default`, then `npx expo install react-native-ble-plx expo-dev-client`, then `npm i @liamcottle/meshcore.js base64-js`. Add the ble-plx config plugin to app.json (`isBackgroundEnabled:false` for now, plus iOS `NSBluetoothAlwaysUsageDescription`). Build dev clients with `eas build --profile development` (iOS needs the Apple team) or run `npx expo run:android` locally.
 2. Metro check: bundle with only the deep imports and confirm there are no `net` / `serialport` errors. Add the `resolveRequest` stub if needed.
 3. Scan with `startDeviceScan([SVC], null, cb)`, list names (typically "MeshCore-…"), and connect via `RnBleConnection.open()`. Accept the OS passkey prompt. Log the negotiated `device.mtu` (expect ≥179).
