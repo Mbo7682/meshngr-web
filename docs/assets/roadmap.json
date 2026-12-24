@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T14:42:46Z",
+  "updated_at": "2026-12-24T19:15:43Z",
   "items": [
     {
       "id": 25,
@@ -38,41 +38,8 @@
       "milestone": null
     },
     {
-      "id": 20,
-      "title": "Repeater over-the-air admin (config + firmware)",
-      "type": "Feature",
-      "state": "open",
-      "labels": [
-        "feature",
-        "backlog"
-      ],
-      "milestone": null
-    },
-    {
       "id": 21,
       "title": "Room server over-the-air firmware update",
-      "type": "Feature",
-      "state": "open",
-      "labels": [
-        "feature",
-        "backlog"
-      ],
-      "milestone": null
-    },
-    {
-      "id": 22,
-      "title": "Companion radio over-the-air firmware update",
-      "type": "Feature",
-      "state": "open",
-      "labels": [
-        "feature",
-        "backlog"
-      ],
-      "milestone": null
-    },
-    {
-      "id": 23,
-      "title": "Connect MeshCore radio via USB on macOS",
       "type": "Feature",
       "state": "open",
       "labels": [
@@ -97,6 +64,39 @@
       "title": "Support Meshtastic radios",
       "type": "Feature",
       "state": "open",
+      "labels": [
+        "feature",
+        "backlog"
+      ],
+      "milestone": null
+    },
+    {
+      "id": 20,
+      "title": "Repeater over-the-air admin (config + firmware)",
+      "type": "Feature",
+      "state": "closed",
+      "labels": [
+        "feature",
+        "backlog"
+      ],
+      "milestone": null
+    },
+    {
+      "id": 22,
+      "title": "Companion radio over-the-air firmware update",
+      "type": "Feature",
+      "state": "closed",
+      "labels": [
+        "feature",
+        "backlog"
+      ],
+      "milestone": null
+    },
+    {
+      "id": 23,
+      "title": "Connect MeshCore radio via USB on macOS",
+      "type": "Feature",
+      "state": "closed",
       "labels": [
         "feature",
         "backlog"
