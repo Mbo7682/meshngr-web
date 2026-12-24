@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T19:15:43Z",
+  "updated_at": "2026-12-24T19:16:00Z",
   "items": [
     {
       "id": 25,
@@ -49,17 +49,6 @@
       "milestone": null
     },
     {
-      "id": 24,
-      "title": "Flash radio firmware from Meshtastic to MeshCore",
-      "type": "Feature",
-      "state": "open",
-      "labels": [
-        "feature",
-        "backlog"
-      ],
-      "milestone": null
-    },
-    {
       "id": 28,
       "title": "Support Meshtastic radios",
       "type": "Feature",
@@ -95,6 +84,17 @@
     {
       "id": 23,
       "title": "Connect MeshCore radio via USB on macOS",
+      "type": "Feature",
+      "state": "closed",
+      "labels": [
+        "feature",
+        "backlog"
+      ],
+      "milestone": null
+    },
+    {
+      "id": 24,
+      "title": "Flash radio firmware from Meshtastic to MeshCore",
       "type": "Feature",
       "state": "closed",
       "labels": [
