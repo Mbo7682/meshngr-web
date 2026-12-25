@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T15:20:07Z",
+  "updated_at": "2026-12-25T15:20:23Z",
   "items": [
     {
       "id": 25,
@@ -41,22 +41,11 @@
       "id": 28,
       "title": "Support Meshtastic radios",
       "type": "Epic",
-      "state": "open",
+      "state": "closed",
       "labels": [
         "feature",
         "backlog",
         "epic"
-      ],
-      "milestone": null
-    },
-    {
-      "id": 33,
-      "title": "Two-way MeshCore ↔ Meshtastic USB flashing & post-flash setup",
-      "type": "Feature",
-      "state": "open",
-      "labels": [
-        "feature",
-        "backlog"
       ],
       "milestone": null
     },
@@ -151,6 +140,17 @@
     {
       "id": 32,
       "title": "Meshtastic radio settings, onboarding & admin",
+      "type": "Feature",
+      "state": "closed",
+      "labels": [
+        "feature",
+        "backlog"
+      ],
+      "milestone": null
+    },
+    {
+      "id": 33,
+      "title": "Two-way MeshCore ↔ Meshtastic USB flashing & post-flash setup",
       "type": "Feature",
       "state": "closed",
       "labels": [
