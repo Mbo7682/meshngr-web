@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T19:16:00Z",
+  "updated_at": "2026-12-25T08:27:33Z",
   "items": [
     {
       "id": 25,
@@ -38,17 +38,6 @@
       "milestone": null
     },
     {
-      "id": 21,
-      "title": "Room server over-the-air firmware update",
-      "type": "Feature",
-      "state": "open",
-      "labels": [
-        "feature",
-        "backlog"
-      ],
-      "milestone": null
-    },
-    {
       "id": 28,
       "title": "Support Meshtastic radios",
       "type": "Feature",
@@ -62,6 +51,17 @@
     {
       "id": 20,
       "title": "Repeater over-the-air admin (config + firmware)",
+      "type": "Feature",
+      "state": "closed",
+      "labels": [
+        "feature",
+        "backlog"
+      ],
+      "milestone": null
+    },
+    {
+      "id": 21,
+      "title": "Room server over-the-air firmware update",
       "type": "Feature",
       "state": "closed",
       "labels": [
