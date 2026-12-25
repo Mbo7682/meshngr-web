@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T08:28:10Z",
+  "updated_at": "2026-12-25T15:20:07Z",
   "items": [
     {
       "id": 25,
@@ -46,50 +46,6 @@
         "feature",
         "backlog",
         "epic"
-      ],
-      "milestone": null
-    },
-    {
-      "id": 29,
-      "title": "Meshtastic clean-room protocol codec & BLE/USB transports",
-      "type": "Feature",
-      "state": "open",
-      "labels": [
-        "feature",
-        "backlog"
-      ],
-      "milestone": null
-    },
-    {
-      "id": 30,
-      "title": "Meshtastic messaging, channels & network indicator UX",
-      "type": "Feature",
-      "state": "open",
-      "labels": [
-        "feature",
-        "backlog"
-      ],
-      "milestone": null
-    },
-    {
-      "id": 31,
-      "title": "Meshtastic nodes, map pins, Traceroute Ping & coverage",
-      "type": "Feature",
-      "state": "open",
-      "labels": [
-        "feature",
-        "backlog"
-      ],
-      "milestone": null
-    },
-    {
-      "id": 32,
-      "title": "Meshtastic radio settings, onboarding & admin",
-      "type": "Feature",
-      "state": "open",
-      "labels": [
-        "feature",
-        "backlog"
       ],
       "milestone": null
     },
@@ -151,6 +107,50 @@
     {
       "id": 24,
       "title": "Flash radio firmware from Meshtastic to MeshCore",
+      "type": "Feature",
+      "state": "closed",
+      "labels": [
+        "feature",
+        "backlog"
+      ],
+      "milestone": null
+    },
+    {
+      "id": 29,
+      "title": "Meshtastic clean-room protocol codec & BLE/USB transports",
+      "type": "Feature",
+      "state": "closed",
+      "labels": [
+        "feature",
+        "backlog"
+      ],
+      "milestone": null
+    },
+    {
+      "id": 30,
+      "title": "Meshtastic messaging, channels & network indicator UX",
+      "type": "Feature",
+      "state": "closed",
+      "labels": [
+        "feature",
+        "backlog"
+      ],
+      "milestone": null
+    },
+    {
+      "id": 31,
+      "title": "Meshtastic nodes, map pins, Traceroute Ping & coverage",
+      "type": "Feature",
+      "state": "closed",
+      "labels": [
+        "feature",
+        "backlog"
+      ],
+      "milestone": null
+    },
+    {
+      "id": 32,
+      "title": "Meshtastic radio settings, onboarding & admin",
       "type": "Feature",
       "state": "closed",
       "labels": [
