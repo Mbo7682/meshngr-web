@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T08:27:33Z",
+  "updated_at": "2026-12-25T08:27:53Z",
   "items": [
     {
       "id": 25,
@@ -40,6 +40,29 @@
     {
       "id": 28,
       "title": "Support Meshtastic radios",
+      "type": "Epic",
+      "state": "open",
+      "labels": [
+        "feature",
+        "backlog",
+        "epic"
+      ],
+      "milestone": null
+    },
+    {
+      "id": 29,
+      "title": "Meshtastic clean-room protocol codec & BLE/USB transports",
+      "type": "Feature",
+      "state": "open",
+      "labels": [
+        "feature",
+        "backlog"
+      ],
+      "milestone": null
+    },
+    {
+      "id": 30,
+      "title": "Meshtastic messaging, channels & network indicator UX",
       "type": "Feature",
       "state": "open",
       "labels": [
