@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T08:27:53Z",
+  "updated_at": "2026-12-25T08:28:10Z",
   "items": [
     {
       "id": 25,
@@ -63,6 +63,39 @@
     {
       "id": 30,
       "title": "Meshtastic messaging, channels & network indicator UX",
+      "type": "Feature",
+      "state": "open",
+      "labels": [
+        "feature",
+        "backlog"
+      ],
+      "milestone": null
+    },
+    {
+      "id": 31,
+      "title": "Meshtastic nodes, map pins, Traceroute Ping & coverage",
+      "type": "Feature",
+      "state": "open",
+      "labels": [
+        "feature",
+        "backlog"
+      ],
+      "milestone": null
+    },
+    {
+      "id": 32,
+      "title": "Meshtastic radio settings, onboarding & admin",
+      "type": "Feature",
+      "state": "open",
+      "labels": [
+        "feature",
+        "backlog"
+      ],
+      "milestone": null
+    },
+    {
+      "id": 33,
+      "title": "Two-way MeshCore ↔ Meshtastic USB flashing & post-flash setup",
       "type": "Feature",
       "state": "open",
       "labels": [
