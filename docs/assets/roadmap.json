@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T15:20:23Z",
+  "updated_at": "2026-12-26T09:16:12Z",
   "items": [
     {
       "id": 25,
@@ -34,6 +34,29 @@
         "feature",
         "backlog",
         "epic"
+      ],
+      "milestone": null
+    },
+    {
+      "id": 35,
+      "title": "Multi-Radio Support (v1.0.3)",
+      "type": "Epic",
+      "state": "open",
+      "labels": [
+        "feature",
+        "backlog",
+        "epic"
+      ],
+      "milestone": null
+    },
+    {
+      "id": 36,
+      "title": "Multi-radio connection pool, saved radios registry & battery-safe reconnect",
+      "type": "Feature",
+      "state": "open",
+      "labels": [
+        "feature",
+        "backlog"
       ],
       "milestone": null
     },
