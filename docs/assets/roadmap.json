@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T09:16:12Z",
+  "updated_at": "2026-12-26T09:16:30Z",
   "items": [
     {
       "id": 25,
@@ -52,6 +52,39 @@
     {
       "id": 36,
       "title": "Multi-radio connection pool, saved radios registry & battery-safe reconnect",
+      "type": "Feature",
+      "state": "open",
+      "labels": [
+        "feature",
+        "backlog"
+      ],
+      "milestone": null
+    },
+    {
+      "id": 37,
+      "title": "Background listeners & cross-radio notifications",
+      "type": "Feature",
+      "state": "open",
+      "labels": [
+        "feature",
+        "backlog"
+      ],
+      "milestone": null
+    },
+    {
+      "id": 38,
+      "title": "Header Settings button & Quick Radio Switcher",
+      "type": "Feature",
+      "state": "open",
+      "labels": [
+        "feature",
+        "backlog"
+      ],
+      "milestone": null
+    },
+    {
+      "id": 39,
+      "title": "Radios Hub replacing the Connect screen",
       "type": "Feature",
       "state": "open",
       "labels": [
